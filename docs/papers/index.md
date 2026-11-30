@@ -50,6 +50,9 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [ModBERT: variant- and methylation-aware DNA language model](bolzanModBERTDNAModification2026.md)
 - [MemOnce: scalable long-context memory states](nieMemOnceScalableMemory2026.md)
 - [Model Carving: jointly learned Transformer topology](zhengModelCarvingTraining2026.md)
+- [Mixture-of-Loops Transformer: KV memory across loops](zhuMixtureLoopsTransformer2026.md)
+- [State Space Attention: learned bounded-memory retention](cakarStateSpaceAttention2026.md)
+- [RIPPLE: relational learning for RNA foundation models](haoRIPPLELearningNucleotide2026.md)
 
 ## Bio AI
 
@@ -262,6 +265,8 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [ModBERT: personal-genome language model](bolzanModBERTDNAModification2026.md)
 - [PIANO: generative integration at 100-million-cell scale](wangPIANOGenerativeModeling2026.md)
 - [AlphaGenome 2: cell-state-specific regulatory variant effects](gayosoAlphaGenome2Predicts2026.md)
+- [RIPPLE: sequence-only nucleotide-relation learning](haoRIPPLELearningNucleotide2026.md)
+- [HapAdapter: diploid adaptation of DNA foundation models](rozowskyHapAdapterTransferLearning2026.md)
 
 ## Cancer Transcriptomics / Clinical Prediction
 
@@ -290,6 +295,8 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [Geometry-based renal-cancer treatment-response signatures](chacholskiGeometryBasedGeneExpression2026.md)
 - [GBM extracellular-matrix programs and post-recurrence survival](ayadExtracellularMatrixSpatial2026.md)
 - [Spatial melanoma-cell states associated with metastasis](antoranzSpatialSingleCell2026.md)
+- [Multi-omics joint dimension reduction for cancer survival](leGoffCancerMultiOmics2026.md)
+- [Cell-type-specific expression from bulk for NSCLC survival](navehCellTypeSpecificExpression2026.md)
 
 ## Bulk RNA-seq
 
@@ -343,6 +350,7 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [Geometry-based renal-cancer treatment-response signatures](chacholskiGeometryBasedGeneExpression2026.md)
 - [RapidGLM: accelerated DE, CRISPR-screen, and cis-eQTL analysis](hungRapidGLMGenomeScale2026.md)
 - [GBM extracellular-matrix programs in longitudinal bulk RNA-seq](ayadExtracellularMatrixSpatial2026.md)
+- [Cell-type-specific expression learnability and survival value](navehCellTypeSpecificExpression2026.md)
 
 ## scRNA-seq
 
@@ -477,6 +485,8 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [Spatial melanoma-cell states associated with metastasis](antoranzSpatialSingleCell2026.md)
 - [FULL-seq: full-length RNA–chromatin single-cell multiome](wangFULLSeqIsoformSpecific2026.md)
 - [LIFE-seq: longitudinal spatial transcriptomics of living tissue](wangLIFESeqLongitudinalSpatial2026.md)
+- [3D spatial-omics alignment and registration benchmark](yaoSystematicBenchmark3D2026.md)
+- [Robust single-cell analysis through donor subsampling](rahmaniRobustSingleCell2026.md)
 
 ## DNA-seq / Variant Analysis
 
@@ -513,6 +523,9 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [SuSiE-OUT: fine-mapping with omitted causal variants](weinstockExcludedCausalVariants2026.md)
 - [Long-read SV local-assembly strategy benchmark](mirusEvaluatingLocalAssembly2026.md)
 - [AlphaGenome 2: cell-state-specific regulatory variant effects](gayosoAlphaGenome2Predicts2026.md)
+- [HapAdapter: diploid personal-genome FM adaptation](rozowskyHapAdapterTransferLearning2026.md)
+- [Short- versus long-read variant calling in difficult regions](zhangStratifiedBenchmarkPerformance2026.md)
+- [TRumut: alignment-free tandem-repeat mutation calling](kimPangenomeConservedKmers2026.md)
 
 ## Microarray
 
@@ -562,6 +575,7 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [SuSiE-OUT: fine-mapping with omitted causal variants](weinstockExcludedCausalVariants2026.md)
 - [DEFA: domain-informed GWAS effector-gene assignment](kohleickDomainInformedEffector2026.md)
 - [AlphaGenome 2: cell-state-specific GWAS variant interpretation](gayosoAlphaGenome2Predicts2026.md)
+- [PRS-LDmix: ancestry-mixed LD panels for polygenic risk](kooPRSLDmixAncestryMixed2026.md)
 
 ## Transcriptomics / Platform
 
@@ -610,6 +624,7 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [Same-section spatial RNA–protein profiling of thin melanoma](antoranzSpatialSingleCell2026.md)
 - [FULL-seq: full-length RNA–chromatin single-cell multiome](wangFULLSeqIsoformSpecific2026.md)
 - [LIFE-seq: longitudinal spatial transcriptomics of living tissue](wangLIFESeqLongitudinalSpatial2026.md)
+- [3D spatial-omics alignment and registration benchmark](yaoSystematicBenchmark3D2026.md)
 
 ## 사용 흐름
 

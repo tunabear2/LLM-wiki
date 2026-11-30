@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-11-24'
+updated: '2026-11-30'
 tags:
 - wiki/paper
 ---
@@ -50,6 +50,9 @@ DNA 분석 섹션은 WGS/WES/targeted sequencing에서 FASTQ를 variant interpre
 | [SuSiE-OUT](weinstockExcludedCausalVariants2026.md) | Input에서 빠진 causal variant가 proxy PIP를 부풀리는 문제를 모델링 | Rejection GWAS·eQTL fine-mapping 전 rare variant·indel filter의 gene-prior 왜곡을 sensitivity analysis |
 | [Long-read SV local-assembly benchmark](mirusEvaluatingLocalAssembly2026.md) | HiFi·ONT의 다섯 consensus 전략을 read quality·flank·전처리별로 분해 비교 | Donor·recipient SV와 expression outlier를 연결하기 전 platform별 local assembly 안정성을 점검 |
 | [AlphaGenome 2](gayosoAlphaGenome2Predicts2026.md) | Cell-state condition을 사용한 non-coding variant effect와 enhancer–gene 예측 | Donor·recipient regulatory variant를 biopsy cell-state eQTL·ASE·chromatin evidence로 우선순위화 |
+| [HapAdapter](rozowskyHapAdapterTransferLearning2026.md) | Haploid DNA FM을 phased diploid personal genome의 allele-specific assay에 적응 | Donor·recipient haplotype의 regulatory effect를 ASE·eQTL·biopsy expression과 교차 검증 |
+| [Difficult-region small-variant benchmark](zhangStratifiedBenchmarkPerformance2026.md) | HG002에서 short/HiFi caller를 mappability·segmental duplication·depth별 비교 | HLA·duplicated immune locus처럼 short-read depth로 해결되지 않는 영역의 long-read 우선순위를 정함 |
+| [TRumut](kimPangenomeConservedKmers2026.md) | Conserved k-mer anchor로 alignment 없이 long-read tandem-repeat mutation을 호출 | Donor·recipient repeat variation 또는 clonal event를 expression outlier와 연결하기 전 보완적 caller로 평가 |
 
 ## 분석 체크리스트
 

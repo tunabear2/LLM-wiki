@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-11-24'
+updated: '2026-11-30'
 tags:
 - wiki/paper
 ---
@@ -101,6 +101,8 @@ scRNA-seq 논문은 cell-level expression, cell-state representation, batch/plat
 | [AlphaGenome 2](gayosoAlphaGenome2Predicts2026.md) | Single-cell atlas condition으로 1-Mb DNA의 regulatory activity와 variant effect를 예측 | Rejection GWAS 변이를 immune·endothelial·tubular state별 enhancer–gene link와 교차 검증 |
 | [FULL-seq](wangFULLSeqIsoformSpecific2026.md) | 같은 세포에서 full-length RNA와 chromatin accessibility를 공동 측정 | Biopsy cell state의 promoter·alternative-first-exon 변화가 gene-level 분석에서 가려지는지 확인 |
 | [LIFE-seq](wangLIFESeqLongitudinalSpatial2026.md) | Living tissue의 RNA를 반복 sampling하는 longitudinal spatial platform | 같은 조직의 injury–rejection–response를 추적하되 sampling-induced inflammation을 sham으로 검증 |
+| [Robust single-cell analysis by donor subsampling](rahmaniRobustSingleCell2026.md) | 개인 subsampling으로 DE·composition·representation의 cross-cohort 재현성을 우선 | Rejection cell state가 특정 환자 구성에 의존하지 않는지 donor·center 층화 반복으로 점검 |
+| [3D spatial-omics alignment benchmark](yaoSystematicBenchmark3D2026.md) | 15개 정합법의 pairwise·3D reconstruction·cross-resolution 성능 비교 | Serial allograft section의 누적 drift를 histology landmark와 여러 metric으로 검증 |
 
 ## 읽을 때 체크할 것
 
