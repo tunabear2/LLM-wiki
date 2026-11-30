@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: high
-updated: '2026-11-24'
+updated: '2026-11-30'
 tags:
 - wiki/paper
 ---
@@ -15,8 +15,9 @@ tags:
 - Item type: preprint
 - Authors: W. Chen; Q. Li; H. Cheng; P. Zhang; Y. Chang; X. Wang; T. N. Tran; C. Li; Y. Yang; Y. Xiao; X. Zhao; W. Wu; A. Ma; A. Mora; M. Rojas; S. Aggarwal; S. H. Lin; S. Li; Q. Ma; G. Wang
 - DOI: 10.64898/2026.11.14.766416
+- PMID: 43100731
 - URL: [Link](https://doi.org/10.64898/2026.11.14.766416)
-- Source/date: bioRxiv v1, posted 2026-11-17
+- Source/date: bioRxiv v1, posted 2026-11-17; PubMed indexed 2026-11-27
 
 ## 1. 한 줄 요약
 

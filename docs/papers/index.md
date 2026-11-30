@@ -2,7 +2,7 @@
 type: index
 status: reference
 rag_priority: low
-updated: '2026-11-24'
+updated: '2026-11-30'
 tags:
 - wiki/index
 ---
@@ -219,6 +219,18 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [GAIN: population-level combinatorial perturbation prediction](anPopulationLevelLearning2026.md)
 - [Zero-shot virtual knock-out rankings and causal-gene recovery](cuiZeroShotVirtualKnockout2026.md)
 - [TabBioMed: benchmark for biomedical tabular learning](mateoBernadoTabBioMedBenchmark2026.md)
+- [CellBench: task-dependent scFM performance and generalization](xuCellBenchTaskDependent2026.md)
+- [interpreTFM: held-out tests for transcriptomic-FM interpretation](huInterpretableFrameworkDecoding2026.md)
+- [Low-dimensional count encoding in single-cell FMs](zhangSingleCellFoundationModelsNeed2026.md)
+- [GNEval: context-specific scFM gene-network benchmark](huGNEvalContextSpecific2026.md)
+- [CYTAP: task-aligned cytokine-response inference](jeongTaskAlignedFoundation2026.md)
+- [VCBench: in-the-wild virtual-cell perturbation benchmark](maoVCBenchBenchmarkingVirtual2026.md)
+- [Synergy-aware multimodal cell foundation models](richterMultimodalCellFoundation2026.md)
+- [Measurement-noise scaling for cellular representations](gowriMeasurementNoiseScaling2026.md)
+- [Mechanism-grounded RNA velocity and foundation models](liMechanismGroundedRNAVelocity2026.md)
+- [GSFM: gene-set foundation model](clarkeGSFMGeneSet2026.md)
+- [RobustCell: attack-defense evaluation for transcriptomic models](liuRobustCellModelAttackDefense2026.md)
+- [SparseKG-Flow: mechanism-grounded virtual-cell drug response](pengSparseKGFlowVirtual2026.md)
 - [GeneBag](liangGeneBagTrainingCell2024.md)
 - [Path-GPTOmic](PathGPTOmicBalancedMultimodal.md)
 - [HEIMDALL](haberHEIMDALLDisentanglingTokenizer2026.md)

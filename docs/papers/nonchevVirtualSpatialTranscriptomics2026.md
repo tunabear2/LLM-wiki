@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: high
-updated: '2026-11-24'
+updated: '2026-11-30'
 tags:
 - wiki/paper
 ---
@@ -15,8 +15,9 @@ tags:
 - Item type: preprint
 - Authors: K. Nonchev; Y. Jang; S. Nlandu Khodo; V. H. Koelzer; G. Raetsch; M. B. Moor
 - DOI: 10.64898/2026.11.17.26368273
+- PMID: 43100439
 - URL: [Link](https://doi.org/10.64898/2026.11.17.26368273)
-- Source/date: medRxiv v1, posted 2026-11-19
+- Source/date: medRxiv v1, posted 2026-11-19; PubMed indexed 2026-11-27
 
 ## 1. 한 줄 요약
 
