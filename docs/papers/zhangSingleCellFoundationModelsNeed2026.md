@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: high
-updated: '2026-11-30'
+updated: '2026-12-12'
 tags:
 - wiki/paper
 ---
@@ -15,6 +15,7 @@ tags:
 - Item type: preprint
 - Authors: L. Zhang; Y. Yang; S. Z. Li
 - DOI: 10.64898/2026.11.24.768376
+- arXiv: [2611.40040](https://arxiv.org/abs/2611.40040)
 - URL: [Link](https://doi.org/10.64898/2026.11.24.768376)
 - Source/date: bioRxiv v1, posted 2026-11-26
 

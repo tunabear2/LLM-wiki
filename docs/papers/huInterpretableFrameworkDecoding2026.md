@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: high
-updated: '2026-11-30'
+updated: '2026-12-12'
 tags:
 - wiki/paper
 ---
@@ -16,7 +16,8 @@ tags:
 - Authors: Y. Hu; Z. Wen; Y. H. Liu; W. Yuan; H. Qin; Z. Lin; D. Klindt; H. Yang; O. Carja; X. M. Zhou
 - DOI: 10.64898/2026.11.16.767062
 - URL: [Link](https://doi.org/10.64898/2026.11.16.767062)
-- Source/date: bioRxiv revised v2, 2026-11-25
+- PMID: [43134322](https://pubmed.ncbi.nlm.nih.gov/43134322/)
+- Source/date: bioRxiv revised v2, 2026-11-25; PubMed indexed 2026-12-04
 
 ## 1. 한 줄 요약
 
