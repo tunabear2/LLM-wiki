@@ -2,7 +2,7 @@
 type: index
 status: reference
 rag_priority: low
-updated: '2026-12-12'
+updated: '2026-12-13'
 tags:
 - wiki/index
 ---
@@ -53,6 +53,7 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [Mixture-of-Loops Transformer: KV memory across loops](zhuMixtureLoopsTransformer2026.md)
 - [State Space Attention: learned bounded-memory retention](cakarStateSpaceAttention2026.md)
 - [RIPPLE: relational learning for RNA foundation models](haoRIPPLELearningNucleotide2026.md)
+- [LoopExit: early prefill exit with a shared KV cache](qinLoopExitPrefillEarly2026.md)
 
 ## Bio AI
 
@@ -297,6 +298,7 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [AlphaGenome 2: cell-state-specific regulatory variant effects](gayosoAlphaGenome2Predicts2026.md)
 - [RIPPLE: sequence-only nucleotide-relation learning](haoRIPPLELearningNucleotide2026.md)
 - [HapAdapter: diploid adaptation of DNA foundation models](rozowskyHapAdapterTransferLearning2026.md)
+- [RNAProfile-Q: assay-conditioned RNA regulation](dingRNAProfileQ2026.md)
 
 ## Cancer Transcriptomics / Clinical Prediction
 
@@ -327,6 +329,7 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [Spatial melanoma-cell states associated with metastasis](antoranzSpatialSingleCell2026.md)
 - [Multi-omics joint dimension reduction for cancer survival](leGoffCancerMultiOmics2026.md)
 - [Cell-type-specific expression from bulk for NSCLC survival](navehCellTypeSpecificExpression2026.md)
+- [Baseline RNA for clinical-outcome prioritization](skolnickPrioritizingPatientsBaseline2026.md)
 
 ## Bulk RNA-seq
 
@@ -381,6 +384,9 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [RapidGLM: accelerated DE, CRISPR-screen, and cis-eQTL analysis](hungRapidGLMGenomeScale2026.md)
 - [GBM extracellular-matrix programs in longitudinal bulk RNA-seq](ayadExtracellularMatrixSpatial2026.md)
 - [Cell-type-specific expression learnability and survival value](navehCellTypeSpecificExpression2026.md)
+- [Baseline RNA for clinical-outcome prioritization](skolnickPrioritizingPatientsBaseline2026.md)
+- [SpliceWeave: short- and long-read isoform reconstruction](liuSpliceWeaveIsoformReconstruction2026.md)
+- [Microarray–RNA-seq batch correction benchmark](sunEvaluatingMicroarrayRNASeqBatch2026.md)
 
 ## scRNA-seq
 
@@ -517,6 +523,10 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [LIFE-seq: longitudinal spatial transcriptomics of living tissue](wangLIFESeqLongitudinalSpatial2026.md)
 - [3D spatial-omics alignment and registration benchmark](yaoSystematicBenchmark3D2026.md)
 - [Robust single-cell analysis through donor subsampling](rahmaniRobustSingleCell2026.md)
+- [MAMBA: cross-batch diffusion for scRNA-seq integration](dingManifoldBatchIntegration2026.md)
+- [RiGHoR: rank-based donor-level differential expression](chatterjeeRiGHoRPseudobulk2026.md)
+- [Ancestry-aware ALL GWAS with single-cell eQTL interpretation](langieAncestryAwareALLGWAS2026.md)
+- [Flex-M: sample-multiplexed single-cell RNA and ATAC](jeonFlexMMultiplexMultiome2026.md)
 
 ## DNA-seq / Variant Analysis
 
@@ -556,6 +566,8 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [HapAdapter: diploid personal-genome FM adaptation](rozowskyHapAdapterTransferLearning2026.md)
 - [Short- versus long-read variant calling in difficult regions](zhangStratifiedBenchmarkPerformance2026.md)
 - [TRumut: alignment-free tandem-repeat mutation calling](kimPangenomeConservedKmers2026.md)
+- [RNAProfile-Q: assay-conditioned RNA regulation](dingRNAProfileQ2026.md)
+- [Pharmacogene calling benchmark with orthogonal genotyping](kennedyPharmacogenomicToolBenchmark2026.md)
 
 ## Microarray
 
@@ -576,6 +588,7 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 
 - [Microarray cell-type deconvolution benchmark](kamaliBenchmarkingCellType2026.md)
 - [Hidden dependencies in endometriosis microarray classifiers](krikunHiddenDependenciesEndometriosis2026.md)
+- [Microarray–RNA-seq batch correction benchmark](sunEvaluatingMicroarrayRNASeqBatch2026.md)
 
 ## GWAS
 
@@ -606,6 +619,8 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [DEFA: domain-informed GWAS effector-gene assignment](kohleickDomainInformedEffector2026.md)
 - [AlphaGenome 2: cell-state-specific GWAS variant interpretation](gayosoAlphaGenome2Predicts2026.md)
 - [PRS-LDmix: ancestry-mixed LD panels for polygenic risk](kooPRSLDmixAncestryMixed2026.md)
+- [Ancestry-aware ALL GWAS with single-cell eQTL interpretation](langieAncestryAwareALLGWAS2026.md)
+- [External validation of 15 stroke polygenic scores](lacazeValidatingStrokePolygenicScores2026.md)
 
 ## Transcriptomics / Platform
 
@@ -655,6 +670,10 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [FULL-seq: full-length RNA–chromatin single-cell multiome](wangFULLSeqIsoformSpecific2026.md)
 - [LIFE-seq: longitudinal spatial transcriptomics of living tissue](wangLIFESeqLongitudinalSpatial2026.md)
 - [3D spatial-omics alignment and registration benchmark](yaoSystematicBenchmark3D2026.md)
+- [SpliceWeave: short- and long-read isoform reconstruction](liuSpliceWeaveIsoformReconstruction2026.md)
+- [Microarray–RNA-seq batch correction benchmark](sunEvaluatingMicroarrayRNASeqBatch2026.md)
+- [SpaBench: sequencing-based spatial workflow benchmark](xuSpaBenchSpatialWorkflows2026.md)
+- [Flex-M: sample-multiplexed single-cell RNA and ATAC](jeonFlexMMultiplexMultiome2026.md)
 
 ## 사용 흐름
 

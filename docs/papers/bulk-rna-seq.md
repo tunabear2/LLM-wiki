@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-11-30'
+updated: '2026-12-13'
 tags:
 - wiki/paper
 ---
@@ -71,6 +71,9 @@ Bulk RNA-seq 논문은 sample/patient-level expression을 임상 phenotype, surv
 | [Geometry-based RCC response signatures](chacholskiGeometryBasedGeneExpression2026.md) | Co-expression geometry로 renal-cancer 치료효과 이질성을 예측 | Rejection therapy response에서 개별 DEG보다 module geometry가 주는 순증분 가치를 trial·기관 외부검증으로 평가 |
 | [RapidGLM](hungRapidGLMGenomeScale2026.md) | Count-model Newton fitting과 batched resampling으로 DESeq2·edgeR·SCEPTRE·cis-eQTL을 가속 | 반복되는 allograft DE·eQTL 분석을 줄이되 reference output·small-P calibration을 먼저 대조 |
 | [Cell-type-specific expression learnability](navehCellTypeSpecificExpression2026.md) | Bulk에서 CTSE와 cell proportion 추정의 R² 상한을 유도하고 NSCLC survival에서 활용성을 비교 | Kidney-atlas deconvolution이 복원할 수 있는 cell-type signal의 ceiling과 graft-outcome 순증분을 분리해 평가 |
+| [SpliceWeave](liuSpliceWeaveIsoformReconstruction2026.md) | Short·long read를 결합해 junction, intron chain, isoform 비율과 differential splicing을 분석 | 같은 allograft biopsy의 paired read에서 rejection 관련 isoform을 교차 검증 |
+| [Microarray–RNA-seq batch correction benchmark](sunEvaluatingMicroarrayRNASeqBatch2026.md) | Paired expression에서 보정법 13개의 DE 오류율과 교차 플랫폼 예측을 비교 | 기존 array와 새 RNA-seq를 합칠 때 환자 중복, label 누수, 군 불균형의 영향을 확인 |
+| [Baseline RNA outcome prioritization](skolnickPrioritizingPatientsBaseline2026.md) | 39개 공개 데이터셋에서 baseline RNA 순위 양끝의 outcome 농축을 평가 | 임상변수 대비 biopsy RNA의 추가 가치와 고위험 구간의 절대 사건율을 평가 |
 
 ## 관련 Article / Report Scraps
 

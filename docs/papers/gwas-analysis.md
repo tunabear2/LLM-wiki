@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-11-30'
+updated: '2026-12-13'
 tags:
 - wiki/paper
 ---
@@ -47,6 +47,8 @@ GWAS 분석 섹션은 genotype array 또는 sequencing-derived variants에서 ge
 | [DEFA](kohleickDomainInformedEffector2026.md) | 서로 다른 biological-domain curation으로 GWAS effector gene을 별도 학습·비교 | Rejection locus의 eQTL·protein·druggability prior가 고르는 gene의 합의와 불일치를 보존 |
 | [AlphaGenome 2](gayosoAlphaGenome2Predicts2026.md) | Cell-state-specific sequence-to-function model로 fine-mapped variant와 enhancer–gene link를 평가 | Rejection GWAS hit을 kidney·immune cell state에 연결하되 낮은 recall을 eQTL·ASE로 보완 |
 | [PRS-LDmix](kooPRSLDmixAncestryMixed2026.md) | Cohort ancestry 비율로 ancestry-specific LD panel을 혼합해 combined-GWAS PRS의 LD mismatch를 완화 | Diverse donor·recipient cohort의 graft-outcome PRS를 ancestry별 calibration과 함께 검증 |
+| [Ancestry-aware ALL GWAS](langieAncestryAwareALLGWAS2026.md) | 표준 GWAS, Tractor, IUT를 비교하고 독립 재현 및 single-cell eQTL 해석을 수행 | 다인종 donor·recipient GWAS 좌위의 방법별 일치와 기능 근거를 분리 |
+| [Stroke PGS portability](lacazeValidatingStrokePolygenicScores2026.md) | Bangladeshi·Pakistani ancestry 20,776명에서 PGS 15개를 임상 baseline 대비 검증 | Graft-outcome PGS의 조정 HR과 ΔC-index를 ancestry별로 별도 평가 |
 
 ## 분석 체크리스트
 

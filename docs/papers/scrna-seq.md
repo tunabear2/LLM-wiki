@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-11-30'
+updated: '2026-12-13'
 tags:
 - wiki/paper
 ---
@@ -103,6 +103,10 @@ scRNA-seq 논문은 cell-level expression, cell-state representation, batch/plat
 | [LIFE-seq](wangLIFESeqLongitudinalSpatial2026.md) | Living tissue의 RNA를 반복 sampling하는 longitudinal spatial platform | 같은 조직의 injury–rejection–response를 추적하되 sampling-induced inflammation을 sham으로 검증 |
 | [Robust single-cell analysis by donor subsampling](rahmaniRobustSingleCell2026.md) | 개인 subsampling으로 DE·composition·representation의 cross-cohort 재현성을 우선 | Rejection cell state가 특정 환자 구성에 의존하지 않는지 donor·center 층화 반복으로 점검 |
 | [3D spatial-omics alignment benchmark](yaoSystematicBenchmark3D2026.md) | 15개 정합법의 pairwise·3D reconstruction·cross-resolution 성능 비교 | Serial allograft section의 누적 drift를 histology landmark와 여러 metric으로 검증 |
+| [MAMBA](dingManifoldBatchIntegration2026.md) | Batch 간 affinity와 diffusion embedding으로 PBMC·pancreas를 정렬 | 여러 기관의 atlas를 맞추면서 rejection 특이 cell state가 남는지 확인 |
+| [RiGHoR](chatterjeeRiGHoRPseudobulk2026.md) | 순위 회귀로 donor-level pseudobulk의 이분산과 이상치에 대응 | Biopsy 간 회수 세포 수가 다를 때 cell-type별 DEG를 교차 확인 |
+| [Flex-M](jeonFlexMMultiplexMultiome2026.md) | Donor multiplexing으로 RNA와 chromatin accessibility를 측정하고 mixed-donor droplet을 분리 | 여러 이식 환자 biopsy의 multiome 비교 전 modality별 donor assignment를 점검 |
+| [Ancestry-aware ALL GWAS](langieAncestryAwareALLGWAS2026.md) | Local-ancestry 검정과 독립 재현 뒤 single-cell eQTL을 colocalization에 사용 | Donor·recipient GWAS 좌위를 kidney·immune cell type에 연결하는 사례 |
 
 ## 읽을 때 체크할 것
 
