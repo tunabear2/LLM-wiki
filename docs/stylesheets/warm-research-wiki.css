@@ -490,6 +490,27 @@ body {
 }
 
 /* Article metadata and reusable tags */
+.kb-paper-date {
+  display: inline-block;
+  padding: 0.06rem 0.32rem;
+  margin-inline-start: 0.15rem;
+  color: var(--kb-text-muted);
+  font-size: 0.65rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: normal;
+  line-height: 1.45;
+  white-space: nowrap;
+  background: #f3f0e8;
+  border-radius: 4px;
+}
+
+.md-typeset h1 .kb-paper-date {
+  color: var(--kb-link);
+  vertical-align: middle;
+  background: var(--kb-yellow-pale);
+}
+
 .kb-article-meta {
   padding: 0.8rem 0 1.05rem;
   margin: 0.15rem 0 1.65rem;

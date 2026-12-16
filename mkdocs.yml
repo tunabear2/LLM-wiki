@@ -13,6 +13,7 @@ exclude_docs: |
 
 hooks:
   - hooks/strip_obsidian_comments.py
+  - hooks/paper_dates.py
 
 theme:
   name: material
@@ -353,7 +354,7 @@ markdown_extensions:
   - pymdownx.details
 
 extra_css:
-  - stylesheets/warm-research-wiki.css?v=20260811
+  - stylesheets/warm-research-wiki.css?v=20261216
 
 extra_javascript:
   - javascripts/warm-research-wiki.js

@@ -8,7 +8,7 @@
         {% if page.meta.type %}
           <span class="kb-article-type">{{ page.meta.type | replace('-', ' ') }}</span>
         {% endif %}
-        {% if page.meta.updated %}
+        {% if page.meta.updated and not latest_paper_update %}
           <span class="kb-article-meta__item">
             <span class="kb-article-meta__label">Updated</span>
             <time datetime="{{ page.meta.updated }}">{{ page.meta.updated }}</time>
