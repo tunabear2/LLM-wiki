@@ -2,7 +2,7 @@
 type: index
 status: reference
 rag_priority: low
-updated: '2026-09-07'
+updated: '2026-12-17'
 tags:
 - wiki/index
 ---
@@ -68,6 +68,7 @@ tags:
   <section class="kb-topic">
   <h3>My Research</h3>
   <ul>
+    <li><a href="project/">Project · 장기 보존액, 세포사멸 RNA와 임베딩</a></li>
     <li><a href="reports/single-cell-fm-kidney-transplant-project-history/">Single-cell FM kidney transplant project</a></li>
     <li><a href="research-questions/">Research questions</a></li>
     <li><a href="reports/kidney-transplant-rejection-classification-summary/">Kidney transplant rejection</a></li>

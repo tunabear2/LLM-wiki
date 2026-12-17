@@ -39,6 +39,26 @@ theme:
 nav:
   - Home: index.md
   - Research Questions: research-questions.md
+  - Project:
+      - 주제별 논문 비교: project/index.md
+      - 장기 보존액:
+          - 신장 보존액 비교 시험: papers/ploegEffectPreservationSolution1992.md
+          - 정적 냉장 보존액 메타분석: papers/ocallaghanPreservationSolutions2012.md
+          - 신장 보존 후 세척액의 RNA: papers/gremmelsSmallRNARepertoire2019.md
+          - 신장 관류액의 miR-218-5p: papers/rutmanExtracellularVesiclesKidney2022.md
+          - 간 보존액의 small RNA: papers/dardenExosomalSmallRNA2025.md
+      - Cell death와 RNA:
+          - 이식 신장 BAX/BCL2와 TLR4: papers/yangElevatedIntragraftExpression2018.md
+          - 신장 허혈과 miR-24: papers/lorenzenMicroRNA24Antagonism2014.md
+          - 내피세포 사멸과 ApoExos: papers/hardyApoptoticEndothelialCells2019.md
+          - 세포사멸과 rRNA 메틸화: papers/cappeSystematicCompositionalAnalysis2023.md
+          - 이식 후 혈청 miR-423-5p: papers/migneaultEndothelialExtracellularVesicle2025.md
+      - 발현값과 FM 임베딩:
+          - scStyling과 scGPT: papers/jeongScStylingQuantileBased2026.md
+          - scCap 환자 표현형 예측: papers/nohAnnotationFreePhenotype2026.md
+          - 적은 라벨에서의 scFM 비교: papers/benhayonBenchmarkingSingleCellFoundation2026.md
+          - 희귀 세포 분류와 PCA 비교: papers/houAccessibleReproducibleDeployment2026.md
+          - Zero-shot 평가의 한계: papers/kedzierskaZeroShotEvaluation2025.md
   - Reports:
       - Single-cell FM Kidney Transplant Project: reports/single-cell-fm-kidney-transplant-project-history.md
       - Kidney Transplant Rejection: reports/kidney-transplant-rejection-classification-summary.md
@@ -354,7 +374,7 @@ markdown_extensions:
   - pymdownx.details
 
 extra_css:
-  - stylesheets/warm-research-wiki.css?v=20261216
+  - stylesheets/warm-research-wiki.css?v=20261217
 
 extra_javascript:
   - javascripts/warm-research-wiki.js

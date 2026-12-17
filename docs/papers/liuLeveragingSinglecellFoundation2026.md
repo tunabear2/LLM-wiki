@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-07-20'
+updated: '2026-12-17'
 tags:
 - wiki/paper
 ---
@@ -93,6 +93,20 @@ Cancer survival prediction은 고차원 RNA-seq, 제한된 환자 수, censoring
 
 주요 결과는 EGSP가 25개 cancer type 평균 C-index 0.724, iAUC 0.771을 달성했고, 7개 암종에서 C-index 0.8을 넘었다는 점이다. Embedding만 쓴 모델보다 raw expression과 clinical variable을 함께 결합했을 때 성능이 크게 좋아졌다.
 %% end method-output %%
+
+### 발현값을 대체할 때와 함께 쓸 때
+
+[원문 표 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13032892/#vbag076-T1)에서 사전학습한 scFoundation 임베딩과 mRNA 발현값의 역할을 비교할 수 있다.
+
+| 입력 | 암종 25개 평균 C-index |
+| --- | ---: |
+| 임베딩 + 임상 변수 | 0.649 |
+| 발현값 + 임상 변수 | 0.681 |
+| 임베딩 + 발현값 + 임상 변수(EGSP) | **0.724** |
+
+발현값을 임베딩으로 대체했을 때 평균 C-index는 0.032 낮았다. 발현값과 임상 변수에 임베딩을 더했을 때는 0.043 높았다. 이 결과는 두 표현이 생존 예측에 서로 보완적인 정보를 줄 수 있음을 보여준다.
+
+[Project · 발현값과 임베딩 비교](../project/index.md#embeddings)
 
 ## 5. Figure 정리
 

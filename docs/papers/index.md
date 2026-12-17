@@ -2,7 +2,7 @@
 type: index
 status: reference
 rag_priority: low
-updated: '2026-12-13'
+updated: '2026-12-17'
 tags:
 - wiki/index
 ---
@@ -10,6 +10,35 @@ tags:
 # Paper Notes
 
 Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간입니다.
+
+## Project
+
+[Project 탭](../project/index.md)에서 장기 보존액, 세포사멸 관련 RNA, 발현값과 임베딩 비교 연구를 시료와 예측 과제별로 살펴볼 수 있습니다.
+
+### 장기 보존액
+
+- [UW와 EuroCollins의 신장이식 결과 비교](ploegEffectPreservationSolution1992.md)
+- [신장 정적 냉장 보존액의 체계적 문헌고찰과 메타분석](ocallaghanPreservationSolutions2012.md)
+- [신장 보존 후 세척액의 소형 세포외소포 RNA](gremmelsSmallRNARepertoire2019.md)
+- [신장 관류액 miR-218-5p와 이식편 기능 지연](rutmanExtracellularVesiclesKidney2022.md)
+- [간 보존액의 엑소좀 small RNA와 이식 후 합병증](dardenExosomalSmallRNA2025.md)
+
+### Cell death와 RNA
+
+- [이식 신장 생검의 BAX/BCL2 발현비와 TLR4](yangElevatedIntragraftExpression2018.md)
+- [허혈·재관류 손상에서 miR-24와 세포자멸사](lorenzenMicroRNA24Antagonism2014.md)
+- [사멸하는 내피세포의 ApoExos에 실린 비암호화 RNA](hardyApoptoticEndothelialCells2019.md)
+- [세 가지 세포사멸 방식과 세포외소포 rRNA 메틸화](cappeSystematicCompositionalAnalysis2023.md)
+- [내피세포 유래 miR-423-5p와 신장 미세혈관](migneaultEndothelialExtracellularVesicle2025.md)
+
+### 발현값과 foundation model 임베딩
+
+- [scStyling 전처리에 따른 발현값과 scGPT 임베딩 비교](jeongScStylingQuantileBased2026.md)
+- [scCap의 발현 기반 군집화와 scGPT 임베딩 결합](nohAnnotationFreePhenotype2026.md)
+- [라벨 수에 따른 TranscriptFormer와 발현값 비교](benhayonBenchmarkingSingleCellFoundation2026.md)
+- [희귀 세포 분류에서 임베딩과 PCA 비교](houAccessibleReproducibleDeployment2026.md)
+- [EGSP의 발현값과 scFoundation 임베딩 결합](liuLeveragingSinglecellFoundation2026.md)
+- [Geneformer와 scGPT의 zero-shot 평가](kedzierskaZeroShotEvaluation2025.md)
 
 ## LLM / Transformer
 
