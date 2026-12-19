@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-07-20'
+updated: '2026-12-19'
 tags:
 - wiki/paper
 ---
@@ -12,10 +12,14 @@ tags:
 ## 기본 정보
 
 - Citation key: `haberHEIMDALLDisentanglingTokenizer2026`
-- Item type: preprint
+- Item type: journal article
 - Authors: Ellie Haber; Shahul Alam; Nicholas Ho; Renming Liu; Evan Trop; Shaoheng Liang; Muyu Yang; Spencer Krieger; Jian Ma
-- DOI: 10.1101/2025.11.09.687403
-- URL: [Link](https://www.biorxiv.org/content/10.1101/2025.11.09.687403v3)
+- Journal: Cell Genomics
+- Source/date: Cell Genomics, 2026-12-11 (online)
+- DOI: 10.1016/j.xgen.2026.101458
+- PMID: 43172223
+- Preprint DOI: 10.1101/2025.11.09.687403
+- URL: [Journal](https://doi.org/10.1016/j.xgen.2026.101458) / [bioRxiv v3](https://www.biorxiv.org/content/10.1101/2025.11.09.687403v3)
 
 ## Abstract
 
@@ -163,6 +167,8 @@ Kidney transplant rejection 연구에서는 scRNA-seq reference atlas와 bulk bi
 %% end annotations %%
 
 ## 11. Bibliography
+
+Haber, Ellie et al. "Heimdall: Disentangling tokenizer design in single-cell foundation models." _Cell Genomics_, 2026. [10.1016/j.xgen.2026.101458](https://doi.org/10.1016/j.xgen.2026.101458).
 
 Haber, Ellie, Shahul Alam, Nicholas Ho, 기타. “HEIMDALL: Disentangling Tokenizer Design for Robust Transfer in Single-Cell Foundation Models”. Preprint, bioRxiv, 2026년 4월 12일. [https://doi.org/10.1101/2025.11.09.687403](https://doi.org/10.1101/2025.11.09.687403).
 

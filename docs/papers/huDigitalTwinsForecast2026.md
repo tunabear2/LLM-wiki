@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: high
-updated: '2026-10-31'
+updated: '2026-12-19'
 tags:
 - wiki/paper
 ---
@@ -16,7 +16,8 @@ tags:
 - Authors: C. Hu; C. Yu; C. Y.-C. Chen
 - DOI: 10.64898/2026.10.23.761347
 - URL: [Link](https://doi.org/10.64898/2026.10.23.761347)
-- Source/date: bioRxiv v1, posted 2026-10-30
+- Source/date: bioRxiv v1, 2026-10-30 / Research Square v1, 2026-12-16
+- Research Square: [10.21203/rs.3.rs-11576122/v1](https://doi.org/10.21203/rs.3.rs-11576122/v1) (저자 순서가 다른 교차 게시본)
 
 ## 1. 한 줄 요약
 

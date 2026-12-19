@@ -2,7 +2,7 @@
 type: index
 status: reference
 rag_priority: low
-updated: '2026-12-17'
+updated: '2026-12-19'
 tags:
 - wiki/index
 ---
@@ -211,7 +211,7 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [CellBridge: calibrated H&E-to-cell-type representation](ogutFineGrainedReliable2026.md)
 - [ProtCell: single-cell proteomics foundation model](huProtCellFoundationModel2026.md)
 - [Unified perturbational modeling for AI virtual cells](weiHowMuchAIVirtual2026.md)
-- [ImmuneTwins: personalized virtual-cell immune trajectories](huDigitalTwinsForecast2026.md)
+- [ImmuneTwins의 개인별 면역 상태 궤적](huDigitalTwinsForecast2026.md) · bioRxiv v1, 2026-10-30 / Research Square v1, 2026-12-16 · [10.64898/2026.10.23.761347](https://doi.org/10.64898/2026.10.23.761347) / [10.21203/rs.3.rs-11576122/v1](https://doi.org/10.21203/rs.3.rs-11576122/v1) — 반복 단일세포 관측을 이용해 개인별 면역 궤적을 예측한다.
 - [Tessera: direction-sensitive spatial representation learning](amirabadSpatiallyInformedDirection2026.md)
 - [VGL-stGen: histology–spatial transcriptomics multimodal model](shinVGLStGenLearning2026.md)
 - [OmicsLM: multi-sample omics reasoning model](sypetkowskiOmicsLMMultimodal2026.md)
@@ -294,9 +294,27 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [PAST: 단일세포 형태·전사체 공동 사전학습](yangSingleCellMorphoMolecular2026.md) · PubMed / Cell Systems, 2026-12-02 · [10.1016/j.cels.2026.101786](https://doi.org/10.1016/j.cels.2026.101786) / [PMID:43126126](https://pubmed.ncbi.nlm.nih.gov/43126126/) — PAST는 같은 세포의 조직 이미지와 전사체를 공동 학습해 H&E에서 단일세포 수준 유전자 발현을 추정한다. 이식 생검의 H&E와 spatial RNA를 연결하는 비교 모델로 활용할 수 있다. 신장 조직과 이식 염증은 별도 도메인이므로 환자·기관 단위 외부 검증과 실제 전사체 대조가 필요하다.
 - [scGPT·Geneformer의 GRN 평가 기준 조직 간 전이](kendiukhovCrossTissueTransfer2026.md) · PubMed / PLOS ONE, 2026-12-01 · [10.1371/journal.pone.0352924](https://doi.org/10.1371/journal.pone.0352924) / [PMID:43118242](https://pubmed.ncbi.nlm.nih.gov/43118242/) — 신장·폐·면역 데이터에서 scGPT와 Geneformer의 유전자 조절 네트워크 평가 기준이 조직 간에 전이되는지 검증한다. 신장 거부반응 데이터에서 GRN 점수와 임계값을 목표 조직 및 세포 유형에 맞춰 재검증하고, 발현 통계 비교군과 후보 연결 범위를 함께 보고하는 근거다.
 - [면역세포 perturbation 예측의 일반화 벤치마크](leeTowardImmuneVirtual2026.md) · PubMed / Briefings in Bioinformatics, indexed 2026-12-01 · [10.1093/bib/bbag664](https://doi.org/10.1093/bib/bbag664) / [PMID:43115049](https://pubmed.ncbi.nlm.nih.gov/43115049/) — 일차 면역세포에서 perturbation 모델 16개의 일반화를 비교하고 새로운 유전자·화합물에서는 단순 기준 대비 확실한 개선 근거가 부족함을 보인다. 거부반응 면역세포의 perturbation 모델을 평가할 때 donor·처리 조건 holdout과 관심 면역세포 집단별 지표를 함께 사용하는 설계에 적용할 수 있다.
+- [발현 순위 토큰화가 유전자 조절 학습에 미치는 영향](xueCellsAreNotSentences2026.md) · bioRxiv, 2026-12-17 · [10.64898/2026.12.16.774671](https://doi.org/10.64898/2026.12.16.774671) — 발현 순위로 토큰을 배열한 단일세포 모델은 유전자 순위의 동시 출현을 학습했으나 발현량의 공동 변동이나 조절 관계를 충분히 포착하지 못했다. 이식 생검의 면역세포에서 임베딩 유사도로 조절 관계를 추정할 때, 발현량을 보존하는 표현과 PCA를 함께 비교하고 세포 상태별 실험 근거를 확인할 수 있다.
+- [PRIMORA의 면역 노화 단일세포 참조 모델](xuPRIMORAImmuneAging2026.md) · bioRxiv, 2026-12-14 · [10.64898/2026.12.10.773106](https://doi.org/10.64898/2026.12.10.773106) — PRIMORA는 인간 혈액세포 3,080만 개의 발현과 자연어를 정렬해 세포 유형별 구성과 상태 변화를 분석한다. 이식 환자의 말초혈액에서 수혜자 연령에 따른 면역세포의 상태 이동과 거부반응에 따른 세포 구성 변화를 분리하는 비교 방법으로 참고할 수 있다.
+- [단일세포 모델의 유전자 조절 네트워크 외부 검증](kendiukhovExternalBiologicalValidation2026.md) · PubMed / BMC Bioinformatics, published 2026-12-10, indexed 2026-12-15 · [10.1186/s12859-026-06764-x](https://doi.org/10.1186/s12859-026-06764-x) / [PMID:43193895](https://pubmed.ncbi.nlm.nih.gov/43193895/) — 단일세포 기반모델이 제안한 유전자 조절 연결을 Perturb-seq, ChIP-seq와 DepMap 의존성 자료로 검증했다. 거부반응 생검에서 도출한 조절 연결을 발현 기반 비교군과 함께 평가하고, 결합·발현 반응·기능 의존성을 별도의 근거로 보고할 수 있다.
+- [scAIR의 단일세포 배치 통합과 scGPT 인코더](liuSingleCellAtlasIntegration2026.md) · bioRxiv, 2026-12-17 · [10.64898/2026.12.17.773713](https://doi.org/10.64898/2026.12.17.773713) — scAIR는 사전학습 scGPT와 경량 Transformer를 선택할 수 있는 단일세포 배치 통합 프레임워크다. 이식 생검의 통합에서 배치 제거 정도와 거부반응 관련 세포 상태 보존을 따로 평가하고, 경량 인코더와 scGPT의 기여를 같은 조건에서 비교할 수 있다.
+- [Macro의 세포주 간 전사 반응 전이](liMacroVirtualCell2026.md) · arXiv revised v2, 2026-12-15 (v1 2026-12-14) · [arXiv:2612.21315](https://arxiv.org/abs/2612.21315v2) — Macro는 다른 세포주의 실측 반응과 목표 세포주의 기저 발현을 이용해 유전자 억제 후 발현 변화를 예측한다. 이식 생검 유래 세포의 반응 예측에서 실측 참조의 전이, 크기 보정, 학습 모델의 기여를 분리해 비교할 수 있다.
+- [EPPT의 화학 자극 전사 반응 예측](dawEPPTFoundationModels2026.md) · bioRxiv v1, 2026-12-14 · [10.64898/2026.12.11.773245](https://doi.org/10.64898/2026.12.11.773245) — EPPT는 단일세포 기반모델의 표현과 데이터베이스 지식을 결합해 학습에서 제외한 화합물의 전사 반응을 예측한다. 이식 연구의 전사 반응 예측에서 외부 약물 정보가 주는 이득을 발현 단독 기준 및 약물 홀드아웃으로 비교하는 데 참고된다.
+- [CellGemma 입력 범위와 추론 비용 평가](chaiAskingCellGemma2026.md) · bioRxiv, 2026-12-14 · [10.64898/2026.12.11.773294](https://doi.org/10.64898/2026.12.11.773294) — CellGemma의 입력에 저발현 유전자가 얼마나 포함되는지와 모델이 유전자 억제 반응을 일관되게 반환하는지 평가했다. 이식 생검의 희귀 면역세포에 적용할 때 관심 유전자의 입력 포함률, 응답 완료율과 처리 시간을 함께 점검할 수 있다.
+- [CellGemma의 농도별 반응 정확도 사전등록 평가](dongDoseMovesOutput2026.md) · bioRxiv v3, 2026-12-17 · [10.64898/2026.12.16.774690](https://doi.org/10.64898/2026.12.16.774690) — CellGemma의 농도 입력을 바꾸면 예측 유전자 목록은 달라졌지만 같은 농도의 실측 반응과 더 잘 일치하지는 않았다. 이식 관련 약물의 전사 반응을 비교할 때 농도 변경에 따른 모델 출력 차이와 실측 농도 반응의 일치도를 별도로 검증할 수 있다.
+- [PertRake의 집단 평균과 세포별 반응 분리](jiangPertRakePoissonRaking2026.md) · bioRxiv, 2026-12-15 · [10.64898/2026.12.13.773759](https://doi.org/10.64898/2026.12.13.773759) — PertRake는 집단 수준의 처리 후 발현 비율과 개별 세포의 발현 분포를 분리해 예측하는 자극 반응 비교 모델이다. 거부반응 세포의 처리 전후 자료에서 집단 평균 이동과 세포 간 변이를 따로 평가하고, 복잡한 모델과 간단한 보정 기준을 비교할 수 있다.
+- [단일세포 자극 스크린의 웰 배치 효과](ghajariPlateDesignConfounds2026.md) · bioRxiv revised v2, 2026-12-14 · [10.64898/2026.11.04.764088](https://doi.org/10.64898/2026.11.04.764088) — 공여자와 처리 조건을 배치한 웰의 기술적 차이가 개인별 반응과 모델 평가 점수를 교란할 수 있음을 보였다. 이식 환자별 자극 반응 예측에서 환자와 웰 배치를 혼동하지 않도록 반복 대조군을 확보하고, 처리 특이적 신호를 별도로 평가할 수 있다.
+- [TAR의 실측 단일세포 반응 검색 기준](babuTargetAlignedRetrieval2026.md) · bioRxiv v1, 2026-12-15 · [10.64898/2026.12.14.773845](https://doi.org/10.64898/2026.12.14.773845) — TAR는 같은 세포 환경에서 유사한 유전자 표적의 관측 반응을 가중 결합해 새로운 표적의 발현 변화를 예측한다. 학습 기반모델의 이득을 검증할 때 같은 세포 유형에서 얻은 실측 반응을 검색·결합하는 간단한 기준으로 사용할 수 있다.
+- [PertVC의 유전자 자극 전사 반응 비교](liuPertVCBiologicallyInformed2026.md) · bioRxiv v1, 2026-12-17 · [10.64898/2026.12.16.774720](https://doi.org/10.64898/2026.12.16.774720) — PertVC는 유전자 관련 사전 정보와 차등발현 신호를 활용하는 단일세포 자극 반응 모델이다. 이식 연구에 적용할 자극 예측 모델을 비교할 때 학습에서 관측한 자극의 범위와 홀드아웃 조건을 기록하고, 차등발현 지표를 전체 발현 오차와 별도로 볼 수 있다.
+- [FusePert의 유전자 문헌·그래프·발현 결합](dongFusePertTranscriptionalResponses2026.md) · bioRxiv, 2026-12-14 · [10.64898/2026.12.13.773655](https://doi.org/10.64898/2026.12.13.773655) — FusePert는 유전자 설명의 언어모델 임베딩, 지식 그래프와 발현을 결합해 단일세포 전사 반응을 예측한다. 거부반응 관련 발현 모델에서 외부 유전자 지식의 추가 가치를 평가하고, 사전 지식 그래프가 평가 자료와 중복되는지 점검하는 데 참고된다.
+- [CAR-CellGemma의 외부 기관 전사체·임상 반응 평가](lingCARCellGemma2026.md) · bioRxiv posted 2026-12-11, Europe PMC indexed 2026-12-13 · [10.64898/2026.12.09.772501](https://doi.org/10.64898/2026.12.09.772501) — CAR-CellGemma는 CAR-T 코호트의 단일세포 전사 반응과 환자 치료 결과를 예측하도록 CellGemma를 적응시킨 모델이다. 이식 전후 전사체를 활용한 위험도 연구에서 기저 시점 예측과 추적 관측을 이용한 위험도 갱신을 나누고, 기관 단위로 평가하는 설계에 참고된다.
+- [Geneformer를 이용한 간질환 면역 상태 전이 분석](rayFoundationModelGuidedMASLD2026.md) · PubMed / Frontiers in Immunology, published 2026-11-30, indexed 2026-12-15 · [10.3389/fimmu.2026.1951568](https://doi.org/10.3389/fimmu.2026.1951568) / [PMID:43189314](https://pubmed.ncbi.nlm.nih.gov/43189314/) — Geneformer 기반 전사체 분석으로 지방간질환의 세포 유형별 상태 전이에 관여할 후보를 탐색했다. 안정 이식군과 거부반응군의 세포 상태를 비교할 때 전이 방향과 세포 유형을 명시하고, 후보 순위의 환자·코호트별 재현성을 확인하는 데 참고된다.
+- [scGPT 임베딩을 이용한 대장암 세포 생태계 모델](dzikDynamicSingleCellDigitalTwin2026.md) · PubMed / PLOS ONE, 2026-12-18 · [10.1371/journal.pone.0364003](https://doi.org/10.1371/journal.pone.0364003) / [PMID:43210756](https://pubmed.ncbi.nlm.nih.gov/43210756/) — 대장암 단일세포 scGPT 임베딩을 종양·면역·기질 집단의 동역학 모형과 연결했다. 이식 환자별 연속 생검 분석에서 세포 구성 추정과 시간에 따른 상태 변화 추정을 분리하는 방법으로 참고할 수 있다.
+- [가상 세포 약리 예측의 명세와 근거](lavecchiaVirtualCellPharmacologicalPrediction2026.md) · PubMed / Expert Opinion on Drug Discovery, 2026-12-18 · [10.1080/17460441.2026.2782116](https://doi.org/10.1080/17460441.2026.2782116) / [PMID:43209245](https://pubmed.ncbi.nlm.nih.gov/43209245/) — 가상 세포의 약리 예측을 평가하기 위해 개입, 생물학적 맥락, 측정할 반응과 판단에 필요한 근거를 명시하는 틀을 제안한다. 이식 전사체의 약물 반응 연구에서 세포 유형, 투약 후 관찰 시점과 비교군을 명시하고 연구용 발현 지표가 뒷받침하는 범위를 기록할 수 있다.
+- [scGPT·Geneformer 희소 특징의 기능 해석](kendiukhovSparseAutoencodersRegulatoryLogic2026.md) · Scientific Reports, 2026-12-10 · [10.1038/s41598-026-82660-x](https://doi.org/10.1038/s41598-026-82660-x) — 희소 오토인코더로 추출한 scGPT·Geneformer 특징은 생물학적 주제별로 묶였지만 표적 유전자 특이적 조절을 뒷받침하는 실험 근거는 제한적이었다. 거부반응 전사체에서 모델 특징에 면역 경로 이름을 붙일 때, 경로 주석의 일치와 조절 표적의 독립 검증을 분리하는 데 참고된다.
 - [GeneBag](liangGeneBagTrainingCell2024.md)
 - [Path-GPTOmic](PathGPTOmicBalancedMultimodal.md)
-- [HEIMDALL](haberHEIMDALLDisentanglingTokenizer2026.md)
+- [HEIMDALL의 단일세포 토크나이저 비교](haberHEIMDALLDisentanglingTokenizer2026.md) · PubMed / Cell Genomics, published 2026-12-11 · [10.1016/j.xgen.2026.101458](https://doi.org/10.1016/j.xgen.2026.101458) / [PMID:43172223](https://pubmed.ncbi.nlm.nih.gov/43172223/) — HEIMDALL은 유전자 식별자, 발현 인코딩과 정렬을 분리해 조직·종·유전자 패널 간 전이에 미치는 영향을 평가한다. 이식 생검에서 단일세포 참조와 실제 분석에 사용하는 유전자 패널이 다를 때 토큰화 설계별 전이 성능을 비교할 수 있다.
 - [USHER](pratapaUSHERGuidingFoundation2025.md)
 - [PARNET: CLIP-seq RNA foundation model](moyonPARNETCLIPSeq2026.md)
 - [DNT: diploid genomic foundation model](leibDNTDiploidGenomic2026.md)
