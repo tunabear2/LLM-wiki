@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-12-13'
+updated: '2026-12-20'
 tags:
 - wiki/paper
 ---
@@ -54,6 +54,8 @@ DNA 분석 섹션은 WGS/WES/targeted sequencing에서 FASTQ를 variant interpre
 | [Difficult-region small-variant benchmark](zhangStratifiedBenchmarkPerformance2026.md) | HG002에서 short/HiFi caller를 mappability·segmental duplication·depth별 비교 | HLA·duplicated immune locus처럼 short-read depth로 해결되지 않는 영역의 long-read 우선순위를 정함 |
 | [TRumut](kimPangenomeConservedKmers2026.md) | Conserved k-mer anchor로 alignment 없이 long-read tandem-repeat mutation을 호출 | Donor·recipient repeat variation 또는 clonal event를 expression outlier와 연결하기 전 보완적 caller로 평가 |
 | [Pharmacogene calling benchmark](kennedyPharmacogenomicToolBenchmark2026.md) | 환자 WGS의 CYP 등 6개 pharmacogene 호출을 orthogonal genotyping과 비교 | CYP3A5 genotype을 약물 노출·graft outcome과 연결하기 전 일치도 평가에 참고 |
+| [scVarSim](wangScVarSimNucleotideSimulation2026.md) | RNA read에서 변이·editing 검출기가 서로를 오탐하는 조건을 모의 평가 | 이식 조직의 RNA 기반 genotype을 paired DNA로 교차 확인 |
+| [Phased MHC and HLA catalog](andradePhasedMHCVariantCatalog2026.md) | 다양한 집단의 WGS로 HLA allele과 3.45 Mb MHC 위상화 변이를 연결 | Donor·recipient의 HLA와 주변 haplotype을 독립 typing과 대조 |
 | [RNAProfile-Q](dingRNAProfileQ2026.md) | Assay 조건으로 RNA 조절을 예측하고 6개 유전자에서 splice-disrupting variant 순위를 평가 | Candidate splice variant를 biopsy junction coverage나 long-read 자료와 대조 |
 
 ## 분석 체크리스트

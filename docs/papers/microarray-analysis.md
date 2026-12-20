@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-12-13'
+updated: '2026-12-20'
 tags:
 - wiki/paper
 ---
@@ -38,6 +38,7 @@ Microarray 분석 섹션은 probe-level intensity에서 normalized expression ma
 | [Microarray deconvolution benchmark](kamaliBenchmarkingCellType2026.md) | FACS truth와 scRNA reference에서 10개 방법·probe 처리·normalization을 비교 | Legacy allograft array의 면역·실질세포 조성을 추정할 때 tissue-specific 재검증이 필요한 기준 |
 | [Hidden dependencies in microarray classifiers](krikunHiddenDependenciesEndometriosis2026.md) | CEL hash, outcome-informed ComBat와 scan-date confounding으로 외부검증 누수를 재구성 | GEO allograft cohort의 중복 biopsy·label leakage를 raw-file provenance와 fold-wise 보정으로 차단 |
 | [Microarray–RNA-seq batch correction benchmark](sunEvaluatingMicroarrayRNASeqBatch2026.md) | Paired 표본에서 13개 보정법의 DE·군집화·예측을 비교하고 지도 보정의 outcome 누수를 평가 | Legacy allograft array와 RNA-seq의 DE·예측을 환자 단위로 분리해 검증 |
+| [TabPFN cross-platform transfer](farooqTabPFNCrossPlatformLUAD2026.md) | GEO microarray의 학습 임계값을 외부 TCGA RNA-seq로 이전해 AUROC와 MCC를 비교 | 기존 allograft array 모델의 교차 플랫폼 판별력과 임계값 이전을 별도 검증 |
 
 ## 분석 체크리스트
 

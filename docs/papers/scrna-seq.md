@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-12-13'
+updated: '2026-12-20'
 tags:
 - wiki/paper
 ---
@@ -107,6 +107,9 @@ scRNA-seq 논문은 cell-level expression, cell-state representation, batch/plat
 | [RiGHoR](chatterjeeRiGHoRPseudobulk2026.md) | 순위 회귀로 donor-level pseudobulk의 이분산과 이상치에 대응 | Biopsy 간 회수 세포 수가 다를 때 cell-type별 DEG를 교차 확인 |
 | [Flex-M](jeonFlexMMultiplexMultiome2026.md) | Donor multiplexing으로 RNA와 chromatin accessibility를 측정하고 mixed-donor droplet을 분리 | 여러 이식 환자 biopsy의 multiome 비교 전 modality별 donor assignment를 점검 |
 | [Ancestry-aware ALL GWAS](langieAncestryAwareALLGWAS2026.md) | Local-ancestry 검정과 독립 재현 뒤 single-cell eQTL을 colocalization에 사용 | Donor·recipient GWAS 좌위를 kidney·immune cell type에 연결하는 사례 |
+| [scVarSim](wangScVarSimNucleotideSimulation2026.md) | 염기 수준 정답을 포함한 scRNA-seq 모의 read로 변이·RNA editing 검출을 비교 | Donor·recipient allele 구분에서 depth와 editing에 따른 오탐을 분리 |
+| [scTREND](yukiScTRENDTimeResolvedHazard2026.md) | 라벨 없는 단일세포 임베딩과 구간별 위험 모형을 연결 | 추적 시기에 따른 면역 세포 상태와 graft outcome의 연관을 검증 |
+| [LongBench](youLongBenchLongReadRNA2026.md) | Matched bulk·single-cell·single-nucleus의 long-read 검출과 pseudobulk 일치도를 비교 | 냉동 생검 nuclei의 isoform 검출이 bulk와 얼마나 일치하는지 평가 |
 
 ## 읽을 때 체크할 것
 

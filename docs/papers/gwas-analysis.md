@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-12-13'
+updated: '2026-12-20'
 tags:
 - wiki/paper
 ---
@@ -49,6 +49,9 @@ GWAS 분석 섹션은 genotype array 또는 sequencing-derived variants에서 ge
 | [PRS-LDmix](kooPRSLDmixAncestryMixed2026.md) | Cohort ancestry 비율로 ancestry-specific LD panel을 혼합해 combined-GWAS PRS의 LD mismatch를 완화 | Diverse donor·recipient cohort의 graft-outcome PRS를 ancestry별 calibration과 함께 검증 |
 | [Ancestry-aware ALL GWAS](langieAncestryAwareALLGWAS2026.md) | 표준 GWAS, Tractor, IUT를 비교하고 독립 재현 및 single-cell eQTL 해석을 수행 | 다인종 donor·recipient GWAS 좌위의 방법별 일치와 기능 근거를 분리 |
 | [Stroke PGS portability](lacazeValidatingStrokePolygenicScores2026.md) | Bangladeshi·Pakistani ancestry 20,776명에서 PGS 15개를 임상 baseline 대비 검증 | Graft-outcome PGS의 조정 HR과 ΔC-index를 ancestry별로 별도 평가 |
+| [Phased MHC and HLA catalog](andradePhasedMHCVariantCatalog2026.md) | GRCh38에서 MHC 변이와 고해상도 HLA allele을 연결한 다인구집단 참조 | Rejection association에서 HLA mismatch와 주변 LD 신호를 구분하는 데 참고 |
+| [MAGEPRO](akamatsuMAGEPROMultiAncestryEQTL2026.md) | 다중 ancestry cis-eQTL 가중치를 정규화 결합해 발현 예측과 TWAS를 개선 | 표본이 적은 donor·recipient ancestry의 신장 eQTL 예측을 단일 집단 모형과 비교 |
+| [SynPAL](wangSynPALMissingPhenotypeGWAS2026.md) | 결측 이산·연속 표현형의 대리 예측을 보정해 GWAS likelihood에 사용 | 일부만 분자형이 측정된 코호트에서 생검 선택 및 추론 타당성 평가 |
 
 ## 분석 체크리스트
 

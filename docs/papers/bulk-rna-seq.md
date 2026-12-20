@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-12-13'
+updated: '2026-12-20'
 tags:
 - wiki/paper
 ---
@@ -74,6 +74,9 @@ Bulk RNA-seq 논문은 sample/patient-level expression을 임상 phenotype, surv
 | [SpliceWeave](liuSpliceWeaveIsoformReconstruction2026.md) | Short·long read를 결합해 junction, intron chain, isoform 비율과 differential splicing을 분석 | 같은 allograft biopsy의 paired read에서 rejection 관련 isoform을 교차 검증 |
 | [Microarray–RNA-seq batch correction benchmark](sunEvaluatingMicroarrayRNASeqBatch2026.md) | Paired expression에서 보정법 13개의 DE 오류율과 교차 플랫폼 예측을 비교 | 기존 array와 새 RNA-seq를 합칠 때 환자 중복, label 누수, 군 불균형의 영향을 확인 |
 | [Baseline RNA outcome prioritization](skolnickPrioritizingPatientsBaseline2026.md) | 39개 공개 데이터셋에서 baseline RNA 순위 양끝의 outcome 농축을 평가 | 임상변수 대비 biopsy RNA의 추가 가치와 고위험 구간의 절대 사건율을 평가 |
+| [GLASS](liGLASSSpliceAwareReadFiltering2026.md) | Read–splice 이벤트 그래프로 long-read 정렬을 필터링해 보수적 조립의 정밀도를 높임 | Biopsy isoform의 필터 전후 정밀도와 새 접합의 손실을 비교 |
+| [scTREND](yukiScTRENDTimeResolvedHazard2026.md) | 단일세포 reference로 bulk의 세포 상태를 추정한 뒤 시간·조건별 위험을 모형화 | Bulk biopsy의 세포 상태 기반 예후를 고정계수 기준과 비교 |
+| [LongBench](youLongBenchLongReadRNA2026.md) | 세 long-read RNA 프로토콜과 short-read를 짝지어 유전자·isoform 정량 및 DE를 비교 | Biopsy isoform이 RNA-seq chemistry와 depth에 따라 달라지는지 검증 |
 
 ## 관련 Article / Report Scraps
 

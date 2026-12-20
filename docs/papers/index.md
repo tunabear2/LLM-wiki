@@ -2,7 +2,7 @@
 type: index
 status: reference
 rag_priority: low
-updated: '2026-12-19'
+updated: '2026-12-20'
 tags:
 - wiki/index
 ---
@@ -83,6 +83,7 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [State Space Attention: learned bounded-memory retention](cakarStateSpaceAttention2026.md)
 - [RIPPLE: relational learning for RNA foundation models](haoRIPPLELearningNucleotide2026.md)
 - [LoopExit: early prefill exit with a shared KV cache](qinLoopExitPrefillEarly2026.md)
+- [SpanCompiler for Position-independent KV Cache](hernandezCanoSpanCompilerKVCache2026.md)
 
 ## Bio AI
 
@@ -346,6 +347,7 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [RIPPLE: sequence-only nucleotide-relation learning](haoRIPPLELearningNucleotide2026.md)
 - [HapAdapter: diploid adaptation of DNA foundation models](rozowskyHapAdapterTransferLearning2026.md)
 - [RNAProfile-Q: assay-conditioned RNA regulation](dingRNAProfileQ2026.md)
+- [SIGMMA Multiscale Histology and Spatial RNA](jeongSIGMMAMultiscaleHistopathology2026.md)
 
 ## Cancer Transcriptomics / Clinical Prediction
 
@@ -377,6 +379,10 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [Multi-omics joint dimension reduction for cancer survival](leGoffCancerMultiOmics2026.md)
 - [Cell-type-specific expression from bulk for NSCLC survival](navehCellTypeSpecificExpression2026.md)
 - [Baseline RNA for clinical-outcome prioritization](skolnickPrioritizingPatientsBaseline2026.md)
+- [SIGMMA Multiscale Histology and Spatial RNA](jeongSIGMMAMultiscaleHistopathology2026.md)
+- [Ferro-aging Signature and Prostate Prognosis](guFerroAgingProstatePrognosis2026.md)
+- [scTREND Time-resolved Cell-state Hazard](yukiScTRENDTimeResolvedHazard2026.md)
+- [TabPFN Microarray-to-RNA-seq Transfer](farooqTabPFNCrossPlatformLUAD2026.md)
 
 ## Bulk RNA-seq
 
@@ -434,6 +440,11 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [Baseline RNA for clinical-outcome prioritization](skolnickPrioritizingPatientsBaseline2026.md)
 - [SpliceWeave: short- and long-read isoform reconstruction](liuSpliceWeaveIsoformReconstruction2026.md)
 - [Microarray–RNA-seq batch correction benchmark](sunEvaluatingMicroarrayRNASeqBatch2026.md)
+- [Ferro-aging Signature and Prostate Prognosis](guFerroAgingProstatePrognosis2026.md)
+- [GLASS Long-read Splice Alignment Filter](liGLASSSpliceAwareReadFiltering2026.md)
+- [scTREND Time-resolved Cell-state Hazard](yukiScTRENDTimeResolvedHazard2026.md)
+- [TabPFN Microarray-to-RNA-seq Transfer](farooqTabPFNCrossPlatformLUAD2026.md)
+- [LongBench Cross-platform Long-read RNA](youLongBenchLongReadRNA2026.md)
 
 ## scRNA-seq
 
@@ -574,6 +585,10 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [RiGHoR: rank-based donor-level differential expression](chatterjeeRiGHoRPseudobulk2026.md)
 - [Ancestry-aware ALL GWAS with single-cell eQTL interpretation](langieAncestryAwareALLGWAS2026.md)
 - [Flex-M: sample-multiplexed single-cell RNA and ATAC](jeonFlexMMultiplexMultiome2026.md)
+- [Ferro-aging Signature and Prostate Prognosis](guFerroAgingProstatePrognosis2026.md)
+- [scVarSim Nucleotide-resolution Simulation](wangScVarSimNucleotideSimulation2026.md)
+- [scTREND Time-resolved Cell-state Hazard](yukiScTRENDTimeResolvedHazard2026.md)
+- [LongBench Cross-platform Long-read RNA](youLongBenchLongReadRNA2026.md)
 
 ## DNA-seq / Variant Analysis
 
@@ -615,6 +630,9 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [TRumut: alignment-free tandem-repeat mutation calling](kimPangenomeConservedKmers2026.md)
 - [RNAProfile-Q: assay-conditioned RNA regulation](dingRNAProfileQ2026.md)
 - [Pharmacogene calling benchmark with orthogonal genotyping](kennedyPharmacogenomicToolBenchmark2026.md)
+- [scVarSim Nucleotide-resolution Simulation](wangScVarSimNucleotideSimulation2026.md)
+- [Phased MHC and HLA Variant Catalog](andradePhasedMHCVariantCatalog2026.md)
+- [LongBench Cross-platform Long-read RNA](youLongBenchLongReadRNA2026.md)
 
 ## Microarray
 
@@ -636,6 +654,7 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [Microarray cell-type deconvolution benchmark](kamaliBenchmarkingCellType2026.md)
 - [Hidden dependencies in endometriosis microarray classifiers](krikunHiddenDependenciesEndometriosis2026.md)
 - [Microarray–RNA-seq batch correction benchmark](sunEvaluatingMicroarrayRNASeqBatch2026.md)
+- [TabPFN Microarray-to-RNA-seq Transfer](farooqTabPFNCrossPlatformLUAD2026.md)
 
 ## GWAS
 
@@ -668,6 +687,9 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [PRS-LDmix: ancestry-mixed LD panels for polygenic risk](kooPRSLDmixAncestryMixed2026.md)
 - [Ancestry-aware ALL GWAS with single-cell eQTL interpretation](langieAncestryAwareALLGWAS2026.md)
 - [External validation of 15 stroke polygenic scores](lacazeValidatingStrokePolygenicScores2026.md)
+- [Phased MHC and HLA Variant Catalog](andradePhasedMHCVariantCatalog2026.md)
+- [MAGEPRO Multi-ancestry Expression Prediction](akamatsuMAGEPROMultiAncestryEQTL2026.md)
+- [SynPAL GWAS with Missing Phenotypes](wangSynPALMissingPhenotypeGWAS2026.md)
 
 ## Transcriptomics / Platform
 
@@ -721,6 +743,12 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [Microarray–RNA-seq batch correction benchmark](sunEvaluatingMicroarrayRNASeqBatch2026.md)
 - [SpaBench: sequencing-based spatial workflow benchmark](xuSpaBenchSpatialWorkflows2026.md)
 - [Flex-M: sample-multiplexed single-cell RNA and ATAC](jeonFlexMMultiplexMultiome2026.md)
+- [SIGMMA Multiscale Histology and Spatial RNA](jeongSIGMMAMultiscaleHistopathology2026.md)
+- [GLASS Long-read Splice Alignment Filter](liGLASSSpliceAwareReadFiltering2026.md)
+- [scTREND Time-resolved Cell-state Hazard](yukiScTRENDTimeResolvedHazard2026.md)
+- [TabPFN Microarray-to-RNA-seq Transfer](farooqTabPFNCrossPlatformLUAD2026.md)
+- [DynaST-seq Nascent and Preexisting Spatial RNA](yinDynaSTSeqSpatiotemporalRNA2026.md)
+- [LongBench Cross-platform Long-read RNA](youLongBenchLongReadRNA2026.md)
 
 ## 사용 흐름
 
