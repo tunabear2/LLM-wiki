@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-12-19'
+updated: '2026-12-21'
 tags:
 - wiki/paper
 ---
@@ -42,6 +42,10 @@ Cell을 하나의 문서처럼, gene을 token처럼 보고 Transformer류 모델
 - Rejection-related immune cell subtype annotation을 보조한다.
 - Gene perturbation 또는 marker gene prioritization을 후보 생성 도구로 사용한다.
 - 모델 embedding과 clinical covariate를 결합해 rejection prediction을 시도한다.
+
+### Bulk RNA-seq과 microarray의 세포 조성 추정
+
+[DECONVersation](okuDECONVersationSingleCell2026.md)은 범용 모델이 만든 임베딩에서 세포 비율을 구하고, [UniCell Deconvolve](charytonowiczUniCellDeconvolve2023.md)는 단일세포 혼합물로 비율 예측을 직접 학습한다. [Ye의 공개 벤치마크](yeMultiFoundationModelBenchmark2026.md)에서 bulk RNA-seq 비교 방법을, [Kamali 등의 연구](kamaliBenchmarkingCellType2026.md)에서 microarray 전처리와 비교군을 확인할 수 있다.
 
 ## 7. 관련 자료
 

@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: high
-updated: '2026-11-09'
+updated: '2026-12-21'
 tags:
 - wiki/paper
 ---
@@ -48,6 +48,10 @@ Probe-to-gene mapping, multi-probe 처리, quantile normalization, reference tra
 ## 7. Transcriptomics·신장이식 연구와의 연결
 
 Legacy transplant microarray에서 kidney/immune scRNA atlas를 reference로 세포 조성을 복원하는 직접적 기준이다. Blood benchmark의 상위 method가 biopsy에서도 최선이라는 보장은 없으므로 histology·flow·spatial proportion이 있는 소규모 truth set으로 다시 검증해야 한다.
+
+### scFM을 적용할 때의 비교 기준
+
+이 연구에서 단일세포 데이터는 세포 유형별 발현의 참조 자료로 쓰였다. 비교한 10개 방법에 범용 scFM은 포함되지 않았다. 따라서 [DECONVersation](okuDECONVersationSingleCell2026.md)을 microarray에 적용한다면 같은 GSE22886 시료와 PBMC 참조에서 MuSiC, qprogwc, CIBERSORTx와 비교하는 후속 실험이 된다. 논문에서 MuSiC의 최고 성능은 전체 probe를 유지하고 quantile normalization한 microarray와 로그 변환한 참조를 사용했을 때였다(Pearson r = 0.74, RMSE = 0.21).
 
 ## 8. 관련 키워드
 

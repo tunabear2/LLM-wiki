@@ -2,7 +2,7 @@
 type: index
 status: reference
 rag_priority: low
-updated: '2026-12-20'
+updated: '2026-12-21'
 tags:
 - wiki/index
 ---
@@ -10,6 +10,13 @@ tags:
 # Paper Notes
 
 Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간입니다.
+
+## 세포 조성 추정 · Bulk RNA-seq과 Microarray
+
+- [DECONVersation](okuDECONVersationSingleCell2026.md) — 범용 단일세포 모델의 임베딩에서 bulk RNA-seq의 세포 비율 추정 · bioRxiv 프리프린트
+- [UniCell Deconvolve](charytonowiczUniCellDeconvolve2023.md) — 단일세포 혼합물로 학습한 분해 전용 모델 · Nature Communications
+- [Multi-Foundation Model Benchmark](yeMultiFoundationModelBenchmark2026.md) — 실제 bulk와 pseudobulk에서 73개 방법을 비교하는 공개 소프트웨어
+- [Microarray deconvolution benchmark](kamaliBenchmarkingCellType2026.md) — 단일세포 참조로 마이크로어레이를 분해한 기존 방법 10종 비교 · iScience
 
 ## Project
 
@@ -417,6 +424,8 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [GGE: few-shot meta-learning for human transcriptomes](yankovitzGGETranscriptomeMetaLearning2026.md)
 - [GeneICL: transcriptomics-aware tabular foundation model](bohlGeneICLTabularFoundation2026.md)
 - [DECONVersation: scFM-derived bulk cell-type deconvolution](okuDECONVersationSingleCell2026.md)
+- [UniCell Deconvolve: pretrained cell fraction estimation](charytonowiczUniCellDeconvolve2023.md)
+- [Multi-Foundation Model Benchmark for Bulk RNA-seq Deconvolution (software)](yeMultiFoundationModelBenchmark2026.md)
 - [scStable: bulk-derived stability testing for scRNA-seq](jiangScStableAssessing2026.md)
 - [EcoNet: TME network-based immunotherapy prediction](wangDeepLearningDrivenTumor2026.md)
 - [MONALEESA clinical–expression–ctDNA survival fusion](wangMultimodalMachineLearning2026.md)

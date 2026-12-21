@@ -84,6 +84,10 @@ nav:
               - TMM Normalization: papers/robinsonScalingNormalization2010.md
               - DESeq2: papers/loveDESeq2Moderated2014.md
               - voom-limma: papers/lawVoomPrecision2014.md
+          - Bulk RNA-seq Deconvolution:
+              - DECONVersation (preprint): papers/okuDECONVersationSingleCell2026.md
+              - UniCell Deconvolve: papers/charytonowiczUniCellDeconvolve2023.md
+              - Multi-Foundation Model Benchmark (software): papers/yeMultiFoundationModelBenchmark2026.md
           - Bulk RNA-seq Recent Papers:
               - Quartet/MAQC Splicing Benchmark: papers/wangBenchmarkingRNASeqAlternative2026.md
               - cellGeometry Deconvolution: papers/lauCellGeometryUltraFast2026.md

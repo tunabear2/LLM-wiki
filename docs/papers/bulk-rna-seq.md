@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-12-20'
+updated: '2026-12-21'
 tags:
 - wiki/paper
 ---
@@ -44,6 +44,9 @@ Bulk RNA-seq 논문은 sample/patient-level expression을 임상 phenotype, surv
 | Paper | 초점 | 내 연구와 연결 |
 | --- | --- | --- |
 | [Quartet/MAQC alternative-splicing benchmark](wangBenchmarkingRNASeqAlternative2026.md) | 42개 실험실·207개 pipeline에서 isoform·splicing event 정확도와 best practice 평가 | Rejection-associated isoform 후보는 short-read discovery 뒤 long-read 또는 targeted PCR로 검증해야 한다는 기준 |
+| [DECONVersation](okuDECONVersationSingleCell2026.md) | 범용 scFM으로 참조와 bulk 시료를 임베딩한 뒤 NNLS로 세포 비율 추정 | 신장 참조에 맞춘 미세조정 전후를 DWLS와 비교 |
+| [UniCell Deconvolve](charytonowiczUniCellDeconvolve2023.md) | 가상 혼합물로 미리 학습해 별도 참조 없이 세포 비율 예측 | 손상된 세뇨관과 면역세포 구별 여부 확인 |
+| [Multi-Foundation Model Benchmark](yeMultiFoundationModelBenchmark2026.md) | 실제 bulk 12개와 pseudobulk 30개를 다루는 공개 벤치마크 | 같은 생검에 서로 다른 참조를 적용한 결과를 짝지어 비교 |
 | [cellGeometry](lauCellGeometryUltraFast2026.md) | 대규모 single-cell reference를 이용한 초고속 bulk RNA-seq deconvolution | Allograft atlas를 reference로 legacy biopsy cohort의 immune·tubular fraction을 추정하는 후보 |
 | [LymphGen-Sig](tumuluruLymphGenSigIntegrating2026.md) | 294-gene expression classifier를 독립 임상시험 RNA-seq에 적용 | Locked subtype classifier와 치료효과 검증을 rejection subtype 연구에 옮기는 설계 참고 |
 | [CellMAGE](ballCellMAGEDeconvolution2026.md) | 알려진 parental genotype 비율과 parental scRNA profile을 이용한 bulk deconvolution | Genetics-aware mixture 분해의 장점과 환자 cohort 적용 조건을 구분하는 사례 |
