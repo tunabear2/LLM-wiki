@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-12-19'
+updated: '2026-12-26'
 tags:
 - wiki/paper
 ---
@@ -13,10 +13,10 @@ tags:
 
 - Citation key: `lingCARCellGemma2026`
 - Item type: preprint
-- Authors: Ling R; Zhang C; Zhou G; Xiong G; Li K; Chen D; Cheng M; Zhou R
+- Authors: Ling R; Zhang C; Zhou G; Xiong G; Li K; Chen D; Chen M; Zhou R
 - DOI: 10.64898/2026.12.09.772501
-- URL: [Link](https://doi.org/10.64898/2026.12.09.772501)
-- Source/date: bioRxiv posted 2026-12-11, Europe PMC indexed 2026-12-13
+- URL: [Link](https://www.biorxiv.org/content/10.64898/2026.12.09.772501v2)
+- Source/date: bioRxiv revised v2, 2026-12-23
 
 ## 1. 한 줄 요약
 
