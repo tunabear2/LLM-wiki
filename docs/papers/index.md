@@ -2,7 +2,7 @@
 type: index
 status: reference
 rag_priority: low
-updated: '2026-12-26'
+updated: '2026-12-27'
 tags:
 - wiki/index
 ---
@@ -91,6 +91,8 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [RIPPLE: relational learning for RNA foundation models](haoRIPPLELearningNucleotide2026.md)
 - [LoopExit: early prefill exit with a shared KV cache](qinLoopExitPrefillEarly2026.md)
 - [SpanCompiler for Position-independent KV Cache](hernandezCanoSpanCompilerKVCache2026.md)
+- [LLM-wiki RAG의 단계별 누락과 비용](switzerRAGCompiledLLMWikis2026.md)
+- [KVBits의 층간 공유 2 KB KV 캐시](bicsiTwoKBTokenSharedKV2026.md)
 
 ## Bio AI
 
@@ -374,6 +376,8 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [사전학습 자료 출처와 scFM 평가 민감도](chiStudyProvenanceEvaluation2026.md) · PubMed / Advanced Science, 2026-12-20 · [10.1002/advs.79375](https://doi.org/10.1002/advs.79375) / [PMID:43218833](https://pubmed.ncbi.nlm.nih.gov/43218833/) — 사전학습 연구의 출처를 대조하고, 동일 세포에서도 발현 비교군과 입력 유전자·참조·평가 단위에 따라 기반모델의 순위가 달라짐을 보였다. 거부반응 평가에서 공개 신장 아틀라스의 연구 출처를 대조하고, 모델과 발현 비교군에 같은 유전자와 환자·기관 홀드아웃을 적용하는 데 직접 참고된다.
 - [BioVirtualCellBench의 언어모델 전사 반응 평가](wangBioVirtualCellBench2026.md) · arXiv v1, 2026-12-18 · [10.48550/arXiv.2612.30162](https://doi.org/10.48550/arXiv.2612.30162) — BioVirtualCellBench는 공개 단일세포 실험에서 뽑은 100개 과제를 활용해 범용 언어모델의 전사 반응 예측을 평가한다. 이식 전사체 반응을 모델로 추정할 때 평균 반응과 무변화 기준선을 포함하고, 면역 경로별로 하류 반응 회수율을 별도로 평가할 수 있다.
 - [scPertEval의 자극 반응 평가 절차 비교](schaferTowardsPrincipledEvaluation2026.md) · bioRxiv revised v2, 2026-12-18 · [10.64898/2026.07.23.740433](https://doi.org/10.64898/2026.07.23.740433) — scPertEval은 단일세포 자극 반응 모델의 평가를 표현 방식, 지표, 보고 단위로 나누고 각 선택이 순위에 미치는 영향을 비교한다. 거부반응 자극 반응 평가에서 전 유전자와 차등발현 유전자, 환자 단위 평균과 세포 분포를 어떻게 비교할지 사전에 명시하는 데 참고된다.
+- [Pandora의 bulk 발현 표현과 유전자 판독](kimPandoraBulkTranscriptomic2026.md)
+- [FoundationDX의 외부 코호트·플랫폼 예후 검증](iranpourFoundationDXCancerOutcomes2026.md)
 
 ## Cancer Transcriptomics / Clinical Prediction
 
@@ -409,6 +413,9 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [Ferro-aging Signature and Prostate Prognosis](guFerroAgingProstatePrognosis2026.md)
 - [scTREND Time-resolved Cell-state Hazard](yukiScTRENDTimeResolvedHazard2026.md)
 - [TabPFN Microarray-to-RNA-seq Transfer](farooqTabPFNCrossPlatformLUAD2026.md)
+- [Pandora의 bulk 발현 표현과 유전자 판독](kimPandoraBulkTranscriptomic2026.md)
+- [FoundationDX의 외부 코호트·플랫폼 예후 검증](iranpourFoundationDXCancerOutcomes2026.md)
+- [PGD의 bulk–pseudobulk 유전자별 차이](rashidPlatformGeneDivergence2026.md)
 
 ## Bulk RNA-seq
 
@@ -473,6 +480,10 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [scTREND Time-resolved Cell-state Hazard](yukiScTRENDTimeResolvedHazard2026.md)
 - [TabPFN Microarray-to-RNA-seq Transfer](farooqTabPFNCrossPlatformLUAD2026.md)
 - [LongBench Cross-platform Long-read RNA](youLongBenchLongReadRNA2026.md)
+- [Pandora의 bulk 발현 표현과 유전자 판독](kimPandoraBulkTranscriptomic2026.md)
+- [FoundationDX의 외부 코호트·플랫폼 예후 검증](iranpourFoundationDXCancerOutcomes2026.md)
+- [실제 혼합 시료 기반 digital cytometry 벤치마크](alonsoRuedaDigitalCytometryMixtures2026.md)
+- [PGD의 bulk–pseudobulk 유전자별 차이](rashidPlatformGeneDivergence2026.md)
 
 ## scRNA-seq
 
@@ -617,6 +628,11 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [scVarSim Nucleotide-resolution Simulation](wangScVarSimNucleotideSimulation2026.md)
 - [scTREND Time-resolved Cell-state Hazard](yukiScTRENDTimeResolvedHazard2026.md)
 - [LongBench Cross-platform Long-read RNA](youLongBenchLongReadRNA2026.md)
+- [PGD의 bulk–pseudobulk 유전자별 차이](rashidPlatformGeneDivergence2026.md)
+- [이식 신장 거부반응의 단일세포 RNA·ATAC 지도](zhengKidneyAllograftSingleCellMultiomics2026.md)
+- [BoundCell의 반응 세포 비율 하한과 공여자 수](wengBoundCellDonorPerturbation2026.md)
+- [TenK10K의 면역세포별 GWAS 후보 유전자](henryTenK10KEffectorGenes2026.md)
+- [Digital-split-seq의 병렬 단일핵 전사체 측정](zengDigitalSplitSeqMicrofluidics2026.md)
 
 ## DNA-seq / Variant Analysis
 
@@ -661,6 +677,7 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [scVarSim Nucleotide-resolution Simulation](wangScVarSimNucleotideSimulation2026.md)
 - [Phased MHC and HLA Variant Catalog](andradePhasedMHCVariantCatalog2026.md)
 - [LongBench Cross-platform Long-read RNA](youLongBenchLongReadRNA2026.md)
+- [SVTP의 팬게놈 기반 long-read 구조변이 유전형](huSVTPPangenomeGenotyping2026.md)
 
 ## Microarray
 
@@ -683,6 +700,7 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [Hidden dependencies in endometriosis microarray classifiers](krikunHiddenDependenciesEndometriosis2026.md)
 - [Microarray–RNA-seq batch correction benchmark](sunEvaluatingMicroarrayRNASeqBatch2026.md)
 - [TabPFN Microarray-to-RNA-seq Transfer](farooqTabPFNCrossPlatformLUAD2026.md)
+- [FoundationDX의 외부 코호트·플랫폼 예후 검증](iranpourFoundationDXCancerOutcomes2026.md)
 
 ## GWAS
 
@@ -718,6 +736,8 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [Phased MHC and HLA Variant Catalog](andradePhasedMHCVariantCatalog2026.md)
 - [MAGEPRO Multi-ancestry Expression Prediction](akamatsuMAGEPROMultiAncestryEQTL2026.md)
 - [SynPAL GWAS with Missing Phenotypes](wangSynPALMissingPhenotypeGWAS2026.md)
+- [SVTP의 팬게놈 기반 long-read 구조변이 유전형](huSVTPPangenomeGenotyping2026.md)
+- [TenK10K의 면역세포별 GWAS 후보 유전자](henryTenK10KEffectorGenes2026.md)
 
 ## Transcriptomics / Platform
 
@@ -777,6 +797,9 @@ Zotero와 Obsidian으로 가져온 논문 정리 문서를 모아두는 공간�
 - [TabPFN Microarray-to-RNA-seq Transfer](farooqTabPFNCrossPlatformLUAD2026.md)
 - [DynaST-seq Nascent and Preexisting Spatial RNA](yinDynaSTSeqSpatiotemporalRNA2026.md)
 - [LongBench Cross-platform Long-read RNA](youLongBenchLongReadRNA2026.md)
+- [PGD의 bulk–pseudobulk 유전자별 차이](rashidPlatformGeneDivergence2026.md)
+- [공간 전사체 초해상도 Registered Report](guSpatialSuperResolutionBenchmark2026.md)
+- [Digital-split-seq의 병렬 단일핵 전사체 측정](zengDigitalSplitSeqMicrofluidics2026.md)
 
 ## 사용 흐름
 

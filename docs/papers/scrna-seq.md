@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-12-20'
+updated: '2026-12-27'
 tags:
 - wiki/paper
 ---
@@ -110,6 +110,11 @@ scRNA-seq 논문은 cell-level expression, cell-state representation, batch/plat
 | [scVarSim](wangScVarSimNucleotideSimulation2026.md) | 염기 수준 정답을 포함한 scRNA-seq 모의 read로 변이·RNA editing 검출을 비교 | Donor·recipient allele 구분에서 depth와 editing에 따른 오탐을 분리 |
 | [scTREND](yukiScTRENDTimeResolvedHazard2026.md) | 라벨 없는 단일세포 임베딩과 구간별 위험 모형을 연결 | 추적 시기에 따른 면역 세포 상태와 graft outcome의 연관을 검증 |
 | [LongBench](youLongBenchLongReadRNA2026.md) | Matched bulk·single-cell·single-nucleus의 long-read 검출과 pseudobulk 일치도를 비교 | 냉동 생검 nuclei의 isoform 검출이 bulk와 얼마나 일치하는지 평가 |
+| [Kidney rejection RNA–ATAC atlas](zhengKidneyAllograftSingleCellMultiomics2026.md) | 생쥐 이식편에서 시점별 면역세포 발현·접근성 지도 작성 | 사람 생검에서 SPP1⁺ 대식세포 상태와 섬유화 연관을 검증 |
+| [BoundCell](wengBoundCellDonorPerturbation2026.md) | 짝지은 처리·대조 실험에서 반응 세포 비율 하한 추정 | 공여자 수와 공여자당 세포 수의 배분을 비교 |
+| [PGD](rashidPlatformGeneDivergence2026.md) | 짝지은 bulk와 pseudobulk의 유전자별 플랫폼 효과를 추정 | 같은 환자의 생검에서 세포 유형별 회수 차이가 발현 서명에 주는 영향 점검 |
+| [TenK10K effector genes](henryTenK10KEffectorGenes2026.md) | 28개 면역 세포 유형의 eQTL을 GWAS에 연결 | 혈액의 후보 조절 프로그램을 이식 조직에서 별도 검증 |
+| [Digital-split-seq](zengDigitalSplitSeqMicrofluidics2026.md) | 병렬 액적 제어와 조합 인덱싱으로 단일핵 발현 측정 | 동결 생검에서 핵 회수율과 세포 조성 편향을 기존법과 비교 |
 
 ## 읽을 때 체크할 것
 

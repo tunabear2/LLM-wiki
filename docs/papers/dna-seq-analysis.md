@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-12-20'
+updated: '2026-12-27'
 tags:
 - wiki/paper
 ---
@@ -57,6 +57,7 @@ DNA 분석 섹션은 WGS/WES/targeted sequencing에서 FASTQ를 variant interpre
 | [scVarSim](wangScVarSimNucleotideSimulation2026.md) | RNA read에서 변이·editing 검출기가 서로를 오탐하는 조건을 모의 평가 | 이식 조직의 RNA 기반 genotype을 paired DNA로 교차 확인 |
 | [Phased MHC and HLA catalog](andradePhasedMHCVariantCatalog2026.md) | 다양한 집단의 WGS로 HLA allele과 3.45 Mb MHC 위상화 변이를 연결 | Donor·recipient의 HLA와 주변 haplotype을 독립 typing과 대조 |
 | [RNAProfile-Q](dingRNAProfileQ2026.md) | Assay 조건으로 RNA 조절을 예측하고 6개 유전자에서 splice-disrupting variant 순위를 평가 | Candidate splice variant를 biopsy junction coverage나 long-read 자료와 대조 |
+| [SVTP](huSVTPPangenomeGenotyping2026.md) | 팬게놈 haplotype과 long read로 알려진 SV의 유전형을 결정 | 공여자·수혜자 자료에서 복잡 좌위의 깊이별 유전형 완결성 확인 |
 
 ## 분석 체크리스트
 

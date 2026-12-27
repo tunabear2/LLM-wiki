@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-12-21'
+updated: '2026-12-27'
 tags:
 - wiki/paper
 ---
@@ -38,6 +38,8 @@ Bulk RNA-seq 논문은 sample/patient-level expression을 임상 phenotype, surv
 | [EGSP: scFoundation embeddings for survival prediction](liuLeveragingSinglecellFoundation2026.md) | TCGA bulk RNA-seq에서 scFoundation embedding, gene expression, clinical variables를 결합한 survival model | Graft survival, rejection-free survival, eGFR decline 예측에서 embedding+gene+clinical 구조를 이식 가능 |
 | [COIN: bulk-single-cell drug sensitivity inference](shangguanDrugSensitivityInference2025.md) | Labeled bulk RNA-seq와 unlabeled scRNA-seq를 contrastive learning으로 연결 | Bulk rejection label을 scRNA-seq cell state score로 전이하는 bridge model 아이디어 |
 | [RNA-Seq vs Microarray in Activated T Cells](zhaoComparisonRNASeqMicroarray2014.1.16..md) | RNA-seq와 microarray의 dynamic range, low-expression, isoform 차이 | Microarray/bulk RNA-seq/scRNA-seq transfer에서 platform shift를 해석하는 기본 근거 |
+| [Pandora](kimPandoraBulkTranscriptomic2026.md) | 고정 bulk 임베딩과 유전자별 발현 판독을 함께 평가 | 생검의 원시 발현과 임상변수 대비 임베딩의 순증분 검증 |
+| [FoundationDX](iranpourFoundationDXCancerOutcomes2026.md) | 유전자 축을 보존하는 저랭크 판독으로 외부 예후 전이 | 동일 판독부를 신규 기관과 플랫폼에서 고정해 검증 |
 
 ## 최근 방법 / Benchmark
 
@@ -80,6 +82,8 @@ Bulk RNA-seq 논문은 sample/patient-level expression을 임상 phenotype, surv
 | [GLASS](liGLASSSpliceAwareReadFiltering2026.md) | Read–splice 이벤트 그래프로 long-read 정렬을 필터링해 보수적 조립의 정밀도를 높임 | Biopsy isoform의 필터 전후 정밀도와 새 접합의 손실을 비교 |
 | [scTREND](yukiScTRENDTimeResolvedHazard2026.md) | 단일세포 reference로 bulk의 세포 상태를 추정한 뒤 시간·조건별 위험을 모형화 | Bulk biopsy의 세포 상태 기반 예후를 고정계수 기준과 비교 |
 | [LongBench](youLongBenchLongReadRNA2026.md) | 세 long-read RNA 프로토콜과 short-read를 짝지어 유전자·isoform 정량 및 DE를 비교 | Biopsy isoform이 RNA-seq chemistry와 depth에 따라 달라지는지 검증 |
+| [Digital cytometry controlled mixtures](alonsoRuedaDigitalCytometryMixtures2026.md) | 조성이 알려진 실제 혼합물에서 분율과 후속 발현 해석 평가 | 손상 신장 세포를 참조에 넣고 뺀 뒤 조성 오차와 경로 회수율 비교 |
+| [PGD](rashidPlatformGeneDivergence2026.md) | 짝지은 bulk와 pseudobulk의 유전자별 분산 분해 | 생검의 면역·기질 프로그램이 플랫폼에 얼마나 민감한지 평가 |
 
 ## 관련 Article / Report Scraps
 

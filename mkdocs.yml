@@ -105,6 +105,8 @@ nav:
               - Cell-Type-Specific Expression Learnability: papers/navehCellTypeSpecificExpression2026.md
               - SpliceWeave Hybrid Isoform Analysis: papers/liuSpliceWeaveIsoformReconstruction2026.md
               - GLASS Long-read Splice Alignment Filter: papers/liGLASSSpliceAwareReadFiltering2026.md
+              - Digital Cytometry in Controlled Mixtures: papers/alonsoRuedaDigitalCytometryMixtures2026.md
+              - PGD Bulk–Pseudobulk Divergence: papers/rashidPlatformGeneDivergence2026.md
           - scRNA-seq Analysis: papers/scrna-seq.md
           - scRNA-seq Core Papers:
               - scran Normalization: papers/lunPoolingNormalizeSingleCell2016.md
@@ -137,6 +139,8 @@ nav:
               - RiGHoR Robust Pseudobulk Testing: papers/chatterjeeRiGHoRPseudobulk2026.md
               - scVarSim Nucleotide-resolution Simulation: papers/wangScVarSimNucleotideSimulation2026.md
               - scTREND Time-resolved Cell-state Hazard: papers/yukiScTRENDTimeResolvedHazard2026.md
+              - Kidney Rejection RNA–ATAC Atlas: papers/zhengKidneyAllograftSingleCellMultiomics2026.md
+              - BoundCell Donor-Level Perturbation Bounds: papers/wengBoundCellDonorPerturbation2026.md
           - DNA-seq / Variant Analysis: papers/dna-seq-analysis.md
           - DNA-seq Core Papers:
               - BWA: papers/liBWAFast2009.md
@@ -164,6 +168,7 @@ nav:
               - TRumut Tandem-Repeat Mutation Calling: papers/kimPangenomeConservedKmers2026.md
               - Pharmacogene Calling Benchmark: papers/kennedyPharmacogenomicToolBenchmark2026.md
               - Phased MHC and HLA Variant Catalog: papers/andradePhasedMHCVariantCatalog2026.md
+              - SVTP Pangenome-Guided SV Genotyping: papers/huSVTPPangenomeGenotyping2026.md
       - Array / Association Analysis:
           - Microarray Analysis: papers/microarray-analysis.md
           - Microarray Core Papers:
@@ -210,6 +215,7 @@ nav:
               - Stroke Polygenic Score Portability: papers/lacazeValidatingStrokePolygenicScores2026.md
               - MAGEPRO Multi-ancestry Expression Prediction: papers/akamatsuMAGEPROMultiAncestryEQTL2026.md
               - SynPAL GWAS with Missing Phenotypes: papers/wangSynPALMissingPhenotypeGWAS2026.md
+              - TenK10K Cell-Type Effector Genes: papers/henryTenK10KEffectorGenes2026.md
       - LLM / Transformer:
           - Attention Is All You Need: papers/vaswaniAttentionAllYou2023.md
           - Transformer: papers/transformer.md
@@ -246,6 +252,8 @@ nav:
           - State Space Attention: papers/cakarStateSpaceAttention2026.md
           - LoopExit Prefill and KV Cache: papers/qinLoopExitPrefillEarly2026.md
           - SpanCompiler for Position-independent KV Cache: papers/hernandezCanoSpanCompilerKVCache2026.md
+          - LLM-wiki RAG Failure Attribution: papers/switzerRAGCompiledLLMWikis2026.md
+          - KVBits Shared Cross-Layer Cache: papers/bicsiTwoKBTokenSharedKV2026.md
       - Bio AI:
           - Single-cell Foundation Models: papers/single-cell-foundation-models.md
           - Geneformer: papers/theodorisTransferLearningNetwork2023.md
@@ -290,6 +298,7 @@ nav:
           - HapAdapter Diploid DNA Foundation Models: papers/rozowskyHapAdapterTransferLearning2026.md
           - RNAProfile-Q Post-transcriptional Regulation: papers/dingRNAProfileQ2026.md
           - SIGMMA Multiscale Histology and Spatial RNA: papers/jeongSIGMMAMultiscaleHistopathology2026.md
+          - Pandora Bulk Transcriptome Modeling: papers/kimPandoraBulkTranscriptomic2026.md
       - Cancer Transcriptomics / Clinical Prediction:
           - EGSP Survival Prediction: papers/liuLeveragingSinglecellFoundation2026.md
           - COIN Drug Sensitivity: papers/shangguanDrugSensitivityInference2025.md
@@ -312,6 +321,7 @@ nav:
           - Multi-Omics Dimension Reduction for Survival: papers/leGoffCancerMultiOmics2026.md
           - Baseline RNA Outcome Prioritization: papers/skolnickPrioritizingPatientsBaseline2026.md
           - Ferro-aging Signature and Prostate Prognosis: papers/guFerroAgingProstatePrognosis2026.md
+          - FoundationDX Cross-Cohort Prognosis: papers/iranpourFoundationDXCancerOutcomes2026.md
       - Transcriptomics / Platform:
           - RNA-Seq vs Microarray: papers/zhaoComparisonRNASeqMicroarray2014.1.16..md
           - Smart-seq2: papers/picelliSmartSeq2Sensitive2013.md
@@ -348,6 +358,8 @@ nav:
           - Flex-M Multiplexed RNA and ATAC: papers/jeonFlexMMultiplexMultiome2026.md
           - DynaST-seq Nascent and Preexisting Spatial RNA: papers/yinDynaSTSeqSpatiotemporalRNA2026.md
           - LongBench Cross-platform Long-read RNA: papers/youLongBenchLongReadRNA2026.md
+          - Spatial RNA Super-Resolution Benchmark: papers/guSpatialSuperResolutionBenchmark2026.md
+          - Digital-split-seq Microfluidics: papers/zengDigitalSplitSeqMicrofluidics2026.md
   - Articles:
       - Article / Report Scraps: articles/index.md
       - Bulk RNA-Seq Foundation Model Benchmark: articles/2026-05-27-bulk-rnaseq-foundation-model-benchmark.md

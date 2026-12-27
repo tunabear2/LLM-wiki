@@ -2,7 +2,7 @@
 type: paper
 status: reference
 rag_priority: medium
-updated: '2026-12-20'
+updated: '2026-12-27'
 tags:
 - wiki/paper
 ---
@@ -52,6 +52,8 @@ GWAS 분석 섹션은 genotype array 또는 sequencing-derived variants에서 ge
 | [Phased MHC and HLA catalog](andradePhasedMHCVariantCatalog2026.md) | GRCh38에서 MHC 변이와 고해상도 HLA allele을 연결한 다인구집단 참조 | Rejection association에서 HLA mismatch와 주변 LD 신호를 구분하는 데 참고 |
 | [MAGEPRO](akamatsuMAGEPROMultiAncestryEQTL2026.md) | 다중 ancestry cis-eQTL 가중치를 정규화 결합해 발현 예측과 TWAS를 개선 | 표본이 적은 donor·recipient ancestry의 신장 eQTL 예측을 단일 집단 모형과 비교 |
 | [SynPAL](wangSynPALMissingPhenotypeGWAS2026.md) | 결측 이산·연속 표현형의 대리 예측을 보정해 GWAS likelihood에 사용 | 일부만 분자형이 측정된 코호트에서 생검 선택 및 추론 타당성 평가 |
+| [TenK10K effector genes](henryTenK10KEffectorGenes2026.md) | 단일세포 eQTL과 GWAS colocalization 및 MR로 후보 유전자 우선순위화 | 이식 유전 좌위의 후보 작용 세포를 신장 생검과 대조 |
+| [SVTP](huSVTPPangenomeGenotyping2026.md) | 팬게놈을 이용해 코호트 수준의 SV 유전형과 대립유전자 빈도를 추정 | SV association 전에 공여자와 수혜자의 깊이·집단별 결측을 점검 |
 
 ## 분석 체크리스트
 
